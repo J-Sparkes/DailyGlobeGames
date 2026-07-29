@@ -1,0 +1,3173 @@
+[
+  {
+    "id": "geo-capital-japan",
+    "category": "geography",
+    "prompt": "What is the capital of Japan?",
+    "choices": [
+      "Tokyo",
+      "Osaka",
+      "Kyoto",
+      "Nagoya"
+    ],
+    "answer": "Tokyo",
+    "relatedCountryId": "japan"
+  },
+  {
+    "id": "geo-longest-river",
+    "category": "geography",
+    "prompt": "Which river is widely considered the longest in the world?",
+    "choices": [
+      "Nile",
+      "Amazon",
+      "Yangtze",
+      "Mississippi"
+    ],
+    "answer": "Nile"
+  },
+  {
+    "id": "geo-largest-ocean",
+    "category": "geography",
+    "prompt": "Which ocean is the largest by surface area?",
+    "choices": [
+      "Pacific",
+      "Atlantic",
+      "Indian",
+      "Arctic"
+    ],
+    "answer": "Pacific"
+  },
+  {
+    "id": "geo-sahara",
+    "category": "geography",
+    "prompt": "The Sahara Desert is mostly in which continent?",
+    "choices": [
+      "Africa",
+      "Asia",
+      "Australia",
+      "South America"
+    ],
+    "answer": "Africa"
+  },
+  {
+    "id": "geo-brazil-lang",
+    "category": "geography",
+    "prompt": "What is the main official language of Brazil?",
+    "choices": [
+      "Portuguese",
+      "Spanish",
+      "French",
+      "English"
+    ],
+    "answer": "Portuguese",
+    "relatedCountryId": "brazil"
+  },
+  {
+    "id": "geo-equator-countries",
+    "category": "geography",
+    "prompt": "Which of these countries does the equator pass through?",
+    "choices": [
+      "Ecuador",
+      "Chile",
+      "Argentina",
+      "Uruguay"
+    ],
+    "answer": "Ecuador",
+    "relatedCountryId": "ecuador"
+  },
+  {
+    "id": "geo-australia-capital",
+    "category": "geography",
+    "prompt": "What is the capital of Australia?",
+    "choices": [
+      "Canberra",
+      "Sydney",
+      "Melbourne",
+      "Brisbane"
+    ],
+    "answer": "Canberra",
+    "relatedCountryId": "australia"
+  },
+  {
+    "id": "geo-landlocked-europe",
+    "category": "geography",
+    "prompt": "Which European country is landlocked?",
+    "choices": [
+      "Switzerland",
+      "Portugal",
+      "Italy",
+      "Greece"
+    ],
+    "answer": "Switzerland",
+    "relatedCountryId": "switzerland"
+  },
+  {
+    "id": "geo-mount-everest",
+    "category": "geography",
+    "prompt": "Mount Everest sits on the border of Nepal and which other country?",
+    "choices": [
+      "China",
+      "India",
+      "Bhutan",
+      "Pakistan"
+    ],
+    "answer": "China",
+    "relatedCountryId": "china"
+  },
+  {
+    "id": "geo-canada-border",
+    "category": "geography",
+    "prompt": "Canada shares its longest land border with which country?",
+    "choices": [
+      "United States",
+      "Mexico",
+      "Russia",
+      "Greenland"
+    ],
+    "answer": "United States",
+    "relatedCountryId": "united-states"
+  },
+  {
+    "id": "geo-nile-mouth",
+    "category": "geography",
+    "prompt": "The Nile River empties into which body of water?",
+    "choices": [
+      "Mediterranean Sea",
+      "Red Sea",
+      "Persian Gulf",
+      "Black Sea"
+    ],
+    "answer": "Mediterranean Sea"
+  },
+  {
+    "id": "geo-iceland-europe",
+    "category": "geography",
+    "prompt": "Iceland is an island nation in which ocean?",
+    "choices": [
+      "Atlantic",
+      "Pacific",
+      "Indian",
+      "Southern"
+    ],
+    "answer": "Atlantic",
+    "relatedCountryId": "iceland"
+  },
+  {
+    "id": "geo-andes",
+    "category": "geography",
+    "prompt": "The Andes mountain range runs primarily along which continent?",
+    "choices": [
+      "South America",
+      "North America",
+      "Africa",
+      "Europe"
+    ],
+    "answer": "South America"
+  },
+  {
+    "id": "geo-turkey-continents",
+    "category": "geography",
+    "prompt": "Turkey spans which two continents?",
+    "choices": [
+      "Europe and Asia",
+      "Asia and Africa",
+      "Europe and Africa",
+      "Asia and Australia"
+    ],
+    "answer": "Europe and Asia",
+    "relatedCountryId": "turkey"
+  },
+  {
+    "id": "geo-capital-kenya",
+    "category": "geography",
+    "prompt": "What is the capital of Kenya?",
+    "choices": [
+      "Nairobi",
+      "Mombasa",
+      "Kisumu",
+      "Nakuru"
+    ],
+    "answer": "Nairobi",
+    "relatedCountryId": "kenya"
+  },
+  {
+    "id": "geo-capital-peru",
+    "category": "geography",
+    "prompt": "What is the capital of Peru?",
+    "choices": [
+      "Lima",
+      "Cusco",
+      "Arequipa",
+      "Trujillo"
+    ],
+    "answer": "Lima",
+    "relatedCountryId": "peru"
+  },
+  {
+    "id": "geo-capital-egypt",
+    "category": "geography",
+    "prompt": "What is the capital of Egypt?",
+    "choices": [
+      "Cairo",
+      "Alexandria",
+      "Giza",
+      "Luxor"
+    ],
+    "answer": "Cairo",
+    "relatedCountryId": "egypt"
+  },
+  {
+    "id": "geo-capital-poland",
+    "category": "geography",
+    "prompt": "What is the capital of Poland?",
+    "choices": [
+      "Warsaw",
+      "Kraków",
+      "Gdańsk",
+      "Wrocław"
+    ],
+    "answer": "Warsaw",
+    "relatedCountryId": "poland"
+  },
+  {
+    "id": "geo-gulf-mexico",
+    "category": "geography",
+    "prompt": "Which country has a long coastline on the Gulf of Mexico and the Pacific?",
+    "choices": [
+      "Mexico",
+      "Cuba",
+      "Belize",
+      "Honduras"
+    ],
+    "answer": "Mexico",
+    "relatedCountryId": "mexico"
+  },
+  {
+    "id": "geo-danube",
+    "category": "geography",
+    "prompt": "The Danube River empties into which sea?",
+    "choices": [
+      "Black Sea",
+      "Baltic Sea",
+      "Adriatic Sea",
+      "North Sea"
+    ],
+    "answer": "Black Sea"
+  },
+  {
+    "id": "geo-strait-gibraltar",
+    "category": "geography",
+    "prompt": "The Strait of Gibraltar separates Spain from which continent?",
+    "choices": [
+      "Africa",
+      "Asia",
+      "South America",
+      "Australia"
+    ],
+    "answer": "Africa"
+  },
+  {
+    "id": "geo-amazon-countries",
+    "category": "geography",
+    "prompt": "Which country contains the largest share of the Amazon rainforest?",
+    "choices": [
+      "Brazil",
+      "Peru",
+      "Colombia",
+      "Bolivia"
+    ],
+    "answer": "Brazil",
+    "relatedCountryId": "brazil"
+  },
+  {
+    "id": "geo-landlocked-asia",
+    "category": "geography",
+    "prompt": "Which of these Asian countries is landlocked?",
+    "choices": [
+      "Mongolia",
+      "Vietnam",
+      "Japan",
+      "Philippines"
+    ],
+    "answer": "Mongolia",
+    "relatedCountryId": "mongolia"
+  },
+  {
+    "id": "geo-scandinavia",
+    "category": "geography",
+    "prompt": "Which country is part of Scandinavia?",
+    "choices": [
+      "Sweden",
+      "Finland",
+      "Iceland",
+      "Estonia"
+    ],
+    "answer": "Sweden",
+    "relatedCountryId": "sweden"
+  },
+  {
+    "id": "geo-horn-africa",
+    "category": "geography",
+    "prompt": "Which country is on the Horn of Africa?",
+    "choices": [
+      "Somalia",
+      "Ghana",
+      "Namibia",
+      "Gabon"
+    ],
+    "answer": "Somalia",
+    "relatedCountryId": "somalia"
+  },
+  {
+    "id": "pop-harry-potter",
+    "category": "pop-culture",
+    "prompt": "In the Harry Potter books, Hogwarts is located in which country?",
+    "choices": [
+      "Scotland",
+      "England",
+      "Wales",
+      "Ireland"
+    ],
+    "answer": "Scotland",
+    "relatedCountryId": "united-kingdom"
+  },
+  {
+    "id": "pop-bond-actor",
+    "category": "pop-culture",
+    "prompt": "Which actor played James Bond in Casino Royale (2006)?",
+    "choices": [
+      "Daniel Craig",
+      "Pierce Brosnan",
+      "Sean Connery",
+      "Roger Moore"
+    ],
+    "answer": "Daniel Craig"
+  },
+  {
+    "id": "pop-beatles-city",
+    "category": "pop-culture",
+    "prompt": "The Beatles formed in which English city?",
+    "choices": [
+      "Liverpool",
+      "London",
+      "Manchester",
+      "Birmingham"
+    ],
+    "answer": "Liverpool",
+    "relatedCountryId": "united-kingdom"
+  },
+  {
+    "id": "pop-olympics-2020",
+    "category": "pop-culture",
+    "prompt": "Which city hosted the Summer Olympics that took place in 2021?",
+    "choices": [
+      "Tokyo",
+      "Paris",
+      "Rio de Janeiro",
+      "London"
+    ],
+    "answer": "Tokyo",
+    "relatedCountryId": "japan"
+  },
+  {
+    "id": "pop-simpsons",
+    "category": "pop-culture",
+    "prompt": "What is the name of the fictional town where The Simpsons live?",
+    "choices": [
+      "Springfield",
+      "Shelbyville",
+      "Quahog",
+      "South Park"
+    ],
+    "answer": "Springfield"
+  },
+  {
+    "id": "pop-star-wars",
+    "category": "pop-culture",
+    "prompt": "In Star Wars, what is the name of Han Solo's ship?",
+    "choices": [
+      "Millennium Falcon",
+      "X-Wing",
+      "Star Destroyer",
+      "TIE Fighter"
+    ],
+    "answer": "Millennium Falcon"
+  },
+  {
+    "id": "pop-fifa-2022",
+    "category": "pop-culture",
+    "prompt": "Which country won the 2022 FIFA World Cup?",
+    "choices": [
+      "Argentina",
+      "France",
+      "Brazil",
+      "Germany"
+    ],
+    "answer": "Argentina",
+    "relatedCountryId": "argentina"
+  },
+  {
+    "id": "pop-taylor-swift",
+    "category": "pop-culture",
+    "prompt": "Taylor Swift's album Folklore was released in which year?",
+    "choices": [
+      "2020",
+      "2018",
+      "2022",
+      "2016"
+    ],
+    "answer": "2020"
+  },
+  {
+    "id": "pop-marvel-wakanda",
+    "category": "pop-culture",
+    "prompt": "In the Marvel films, Wakanda is a fictional country in which continent?",
+    "choices": [
+      "Africa",
+      "Asia",
+      "Europe",
+      "South America"
+    ],
+    "answer": "Africa"
+  },
+  {
+    "id": "pop-friends",
+    "category": "pop-culture",
+    "prompt": "The sitcom Friends is set mainly in which U.S. city?",
+    "choices": [
+      "New York City",
+      "Los Angeles",
+      "Chicago",
+      "Boston"
+    ],
+    "answer": "New York City",
+    "relatedCountryId": "united-states"
+  },
+  {
+    "id": "pop-bollywood",
+    "category": "pop-culture",
+    "prompt": "Bollywood films are primarily associated with which Indian city?",
+    "choices": [
+      "Mumbai",
+      "Delhi",
+      "Kolkata",
+      "Chennai"
+    ],
+    "answer": "Mumbai",
+    "relatedCountryId": "india"
+  },
+  {
+    "id": "pop-nintendo",
+    "category": "pop-culture",
+    "prompt": "Nintendo was founded in which country?",
+    "choices": [
+      "Japan",
+      "United States",
+      "South Korea",
+      "China"
+    ],
+    "answer": "Japan",
+    "relatedCountryId": "japan"
+  },
+  {
+    "id": "pop-eurovision-abba",
+    "category": "pop-culture",
+    "prompt": "ABBA won Eurovision for which country?",
+    "choices": [
+      "Sweden",
+      "Norway",
+      "Denmark",
+      "Finland"
+    ],
+    "answer": "Sweden",
+    "relatedCountryId": "sweden"
+  },
+  {
+    "id": "pop-lotr",
+    "category": "pop-culture",
+    "prompt": "The Lord of the Rings films were shot largely in which country?",
+    "choices": [
+      "New Zealand",
+      "Australia",
+      "Ireland",
+      "Canada"
+    ],
+    "answer": "New Zealand",
+    "relatedCountryId": "new-zealand"
+  },
+  {
+    "id": "pop-super-bowl",
+    "category": "pop-culture",
+    "prompt": "The Super Bowl is the championship game of which sport?",
+    "choices": [
+      "American football",
+      "Baseball",
+      "Basketball",
+      "Ice hockey"
+    ],
+    "answer": "American football"
+  },
+  {
+    "id": "pop-psy-gangnam",
+    "category": "pop-culture",
+    "prompt": "The hit song Gangnam Style is from which country?",
+    "choices": [
+      "South Korea",
+      "Japan",
+      "China",
+      "Thailand"
+    ],
+    "answer": "South Korea",
+    "relatedCountryId": "south-korea"
+  },
+  {
+    "id": "pop-reggae",
+    "category": "pop-culture",
+    "prompt": "Reggae music originated in which country?",
+    "choices": [
+      "Jamaica",
+      "Cuba",
+      "Trinidad and Tobago",
+      "Bahamas"
+    ],
+    "answer": "Jamaica",
+    "relatedCountryId": "jamaica"
+  },
+  {
+    "id": "pop-samba",
+    "category": "pop-culture",
+    "prompt": "Samba is most closely associated with which country?",
+    "choices": [
+      "Brazil",
+      "Argentina",
+      "Portugal",
+      "Spain"
+    ],
+    "answer": "Brazil",
+    "relatedCountryId": "brazil"
+  },
+  {
+    "id": "pop-anime",
+    "category": "pop-culture",
+    "prompt": "Anime as a global entertainment style is most associated with which country?",
+    "choices": [
+      "Japan",
+      "South Korea",
+      "China",
+      "United States"
+    ],
+    "answer": "Japan",
+    "relatedCountryId": "japan"
+  },
+  {
+    "id": "pop-olympics-rings",
+    "category": "pop-culture",
+    "prompt": "How many interlocking rings appear on the Olympic flag?",
+    "choices": [
+      "5",
+      "4",
+      "6",
+      "7"
+    ],
+    "answer": "5"
+  },
+  {
+    "id": "pop-harry-platform",
+    "category": "pop-culture",
+    "prompt": "In Harry Potter, which platform number leads to Hogwarts?",
+    "choices": [
+      "9¾",
+      "7½",
+      "13",
+      "3"
+    ],
+    "answer": "9¾"
+  },
+  {
+    "id": "pop-beatles-album",
+    "category": "pop-culture",
+    "prompt": "Which Beatles album cover shows the band walking across a zebra crossing?",
+    "choices": [
+      "Abbey Road",
+      "Revolver",
+      "Let It Be",
+      "Rubber Soul"
+    ],
+    "answer": "Abbey Road"
+  },
+  {
+    "id": "pop-world-cup-hosts-2010",
+    "category": "pop-culture",
+    "prompt": "Which country hosted the 2010 FIFA World Cup?",
+    "choices": [
+      "South Africa",
+      "Germany",
+      "Brazil",
+      "Russia"
+    ],
+    "answer": "South Africa",
+    "relatedCountryId": "south-africa"
+  },
+  {
+    "id": "pop-cannes",
+    "category": "pop-culture",
+    "prompt": "The Cannes Film Festival is held in which country?",
+    "choices": [
+      "France",
+      "Italy",
+      "Spain",
+      "Switzerland"
+    ],
+    "answer": "France",
+    "relatedCountryId": "france"
+  },
+  {
+    "id": "event-moon-landing",
+    "category": "world-events",
+    "prompt": "In which year did humans first land on the Moon?",
+    "choices": [
+      "1969",
+      "1965",
+      "1972",
+      "1959"
+    ],
+    "answer": "1969"
+  },
+  {
+    "id": "event-berlin-wall",
+    "category": "world-events",
+    "prompt": "In which year did the Berlin Wall fall?",
+    "choices": [
+      "1989",
+      "1991",
+      "1979",
+      "1985"
+    ],
+    "answer": "1989",
+    "relatedCountryId": "germany"
+  },
+  {
+    "id": "event-ww2-end-europe",
+    "category": "world-events",
+    "prompt": "World War II ended in Europe in which year?",
+    "choices": [
+      "1945",
+      "1944",
+      "1946",
+      "1939"
+    ],
+    "answer": "1945"
+  },
+  {
+    "id": "event-titanic",
+    "category": "world-events",
+    "prompt": "The Titanic sank in which year?",
+    "choices": [
+      "1912",
+      "1905",
+      "1920",
+      "1898"
+    ],
+    "answer": "1912"
+  },
+  {
+    "id": "event-nelson-mandela",
+    "category": "world-events",
+    "prompt": "Nelson Mandela became president of which country in 1994?",
+    "choices": [
+      "South Africa",
+      "Kenya",
+      "Nigeria",
+      "Zimbabwe"
+    ],
+    "answer": "South Africa",
+    "relatedCountryId": "south-africa"
+  },
+  {
+    "id": "event-chernobyl",
+    "category": "world-events",
+    "prompt": "The Chernobyl nuclear disaster happened in which year?",
+    "choices": [
+      "1986",
+      "1979",
+      "1991",
+      "1982"
+    ],
+    "answer": "1986"
+  },
+  {
+    "id": "event-9-11",
+    "category": "world-events",
+    "prompt": "The September 11 attacks took place in which year?",
+    "choices": [
+      "2001",
+      "1999",
+      "2003",
+      "2005"
+    ],
+    "answer": "2001",
+    "relatedCountryId": "united-states"
+  },
+  {
+    "id": "event-pandemic-covid",
+    "category": "world-events",
+    "prompt": "COVID-19 was declared a pandemic by the WHO in which year?",
+    "choices": [
+      "2020",
+      "2019",
+      "2021",
+      "2018"
+    ],
+    "answer": "2020"
+  },
+  {
+    "id": "event-suffrage-nz",
+    "category": "world-events",
+    "prompt": "Which country was the first to grant women the right to vote in national elections?",
+    "choices": [
+      "New Zealand",
+      "United States",
+      "United Kingdom",
+      "Finland"
+    ],
+    "answer": "New Zealand",
+    "relatedCountryId": "new-zealand"
+  },
+  {
+    "id": "event-suez",
+    "category": "world-events",
+    "prompt": "The Suez Canal connects the Mediterranean Sea to which other sea?",
+    "choices": [
+      "Red Sea",
+      "Black Sea",
+      "Caspian Sea",
+      "Arabian Sea"
+    ],
+    "answer": "Red Sea",
+    "relatedCountryId": "egypt"
+  },
+  {
+    "id": "event-independence-india",
+    "category": "world-events",
+    "prompt": "India gained independence from Britain in which year?",
+    "choices": [
+      "1947",
+      "1950",
+      "1935",
+      "1962"
+    ],
+    "answer": "1947",
+    "relatedCountryId": "india"
+  },
+  {
+    "id": "event-apollo-13",
+    "category": "world-events",
+    "prompt": "Apollo 13's famous aborted Moon mission launched in which year?",
+    "choices": [
+      "1970",
+      "1969",
+      "1972",
+      "1968"
+    ],
+    "answer": "1970"
+  },
+  {
+    "id": "event-cold-war-end",
+    "category": "world-events",
+    "prompt": "The Soviet Union formally dissolved in which year?",
+    "choices": [
+      "1991",
+      "1989",
+      "1993",
+      "1985"
+    ],
+    "answer": "1991",
+    "relatedCountryId": "russia"
+  },
+  {
+    "id": "event-eu-founding",
+    "category": "world-events",
+    "prompt": "Which treaty is widely seen as founding what became the European Union?",
+    "choices": [
+      "Treaty of Rome",
+      "Treaty of Versailles",
+      "Maastricht only",
+      "Treaty of Paris 1783"
+    ],
+    "answer": "Treaty of Rome"
+  },
+  {
+    "id": "event-unesco",
+    "category": "world-events",
+    "prompt": "UNESCO is best known for protecting what?",
+    "choices": [
+      "World Heritage sites",
+      "Ocean fisheries",
+      "Space debris",
+      "Currency markets"
+    ],
+    "answer": "World Heritage sites"
+  },
+  {
+    "id": "event-ww1-start",
+    "category": "world-events",
+    "prompt": "World War I began in which year?",
+    "choices": [
+      "1914",
+      "1918",
+      "1905",
+      "1929"
+    ],
+    "answer": "1914"
+  },
+  {
+    "id": "event-magna-carta",
+    "category": "world-events",
+    "prompt": "Magna Carta was sealed in which country in 1215?",
+    "choices": [
+      "England",
+      "France",
+      "Spain",
+      "Italy"
+    ],
+    "answer": "England",
+    "relatedCountryId": "united-kingdom"
+  },
+  {
+    "id": "event-partition-india",
+    "category": "world-events",
+    "prompt": "The 1947 partition created India and which other country?",
+    "choices": [
+      "Pakistan",
+      "Bangladesh",
+      "Sri Lanka",
+      "Nepal"
+    ],
+    "answer": "Pakistan",
+    "relatedCountryId": "pakistan"
+  },
+  {
+    "id": "event-eu-euro",
+    "category": "world-events",
+    "prompt": "Euro banknotes and coins entered circulation in which year?",
+    "choices": [
+      "2002",
+      "1999",
+      "2005",
+      "1992"
+    ],
+    "answer": "2002"
+  },
+  {
+    "id": "event-rwanda",
+    "category": "world-events",
+    "prompt": "The Rwandan genocide took place mainly in which year?",
+    "choices": [
+      "1994",
+      "1984",
+      "2004",
+      "1974"
+    ],
+    "answer": "1994",
+    "relatedCountryId": "rwanda"
+  },
+  {
+    "id": "event-hong-kong",
+    "category": "world-events",
+    "prompt": "Hong Kong was handed over from Britain to China in which year?",
+    "choices": [
+      "1997",
+      "1984",
+      "2000",
+      "1992"
+    ],
+    "answer": "1997",
+    "relatedCountryId": "china"
+  },
+  {
+    "id": "fun-vatican",
+    "category": "fun-facts",
+    "prompt": "What is the world's smallest country by area?",
+    "choices": [
+      "Vatican City",
+      "Monaco",
+      "San Marino",
+      "Liechtenstein"
+    ],
+    "answer": "Vatican City",
+    "relatedCountryId": "vatican-city"
+  },
+  {
+    "id": "fun-time-zones-france",
+    "category": "fun-facts",
+    "prompt": "Which country spans the most time zones, counting overseas territories?",
+    "choices": [
+      "France",
+      "Russia",
+      "United States",
+      "China"
+    ],
+    "answer": "France",
+    "relatedCountryId": "france"
+  },
+  {
+    "id": "fun-great-wall",
+    "category": "fun-facts",
+    "prompt": "The Great Wall is primarily associated with which country?",
+    "choices": [
+      "China",
+      "Mongolia",
+      "Japan",
+      "Korea"
+    ],
+    "answer": "China",
+    "relatedCountryId": "china"
+  },
+  {
+    "id": "fun-kangaroo",
+    "category": "fun-facts",
+    "prompt": "Kangaroos are native to which country?",
+    "choices": [
+      "Australia",
+      "New Zealand",
+      "South Africa",
+      "Indonesia"
+    ],
+    "answer": "Australia",
+    "relatedCountryId": "australia"
+  },
+  {
+    "id": "fun-zero-degrees",
+    "category": "fun-facts",
+    "prompt": "The Prime Meridian runs through which city?",
+    "choices": [
+      "Greenwich",
+      "Paris",
+      "Rome",
+      "Berlin"
+    ],
+    "answer": "Greenwich",
+    "relatedCountryId": "united-kingdom"
+  },
+  {
+    "id": "fun-antarctica",
+    "category": "fun-facts",
+    "prompt": "Which continent has no permanent human residents?",
+    "choices": [
+      "Antarctica",
+      "Australia",
+      "Africa",
+      "Europe"
+    ],
+    "answer": "Antarctica"
+  },
+  {
+    "id": "fun-flag-canada",
+    "category": "fun-facts",
+    "prompt": "Which leaf appears on the Canadian flag?",
+    "choices": [
+      "Maple",
+      "Oak",
+      "Palm",
+      "Olive"
+    ],
+    "answer": "Maple",
+    "relatedCountryId": "canada"
+  },
+  {
+    "id": "fun-dead-sea",
+    "category": "fun-facts",
+    "prompt": "The Dead Sea borders Israel and which other country?",
+    "choices": [
+      "Jordan",
+      "Egypt",
+      "Syria",
+      "Lebanon"
+    ],
+    "answer": "Jordan",
+    "relatedCountryId": "jordan"
+  },
+  {
+    "id": "fun-iceland-energy",
+    "category": "fun-facts",
+    "prompt": "Iceland gets much of its electricity from which source?",
+    "choices": [
+      "Geothermal and hydro",
+      "Coal",
+      "Oil",
+      "Nuclear"
+    ],
+    "answer": "Geothermal and hydro",
+    "relatedCountryId": "iceland"
+  },
+  {
+    "id": "fun-panama-canal",
+    "category": "fun-facts",
+    "prompt": "The Panama Canal links the Atlantic Ocean to which other ocean?",
+    "choices": [
+      "Pacific",
+      "Indian",
+      "Arctic",
+      "Southern"
+    ],
+    "answer": "Pacific",
+    "relatedCountryId": "panama"
+  },
+  {
+    "id": "fun-double-landlocked",
+    "category": "fun-facts",
+    "prompt": "Which country is double-landlocked (surrounded only by landlocked countries)?",
+    "choices": [
+      "Liechtenstein",
+      "Austria",
+      "Hungary",
+      "Czechia"
+    ],
+    "answer": "Liechtenstein",
+    "relatedCountryId": "liechtenstein"
+  },
+  {
+    "id": "fun-coffee-ethiopia",
+    "category": "fun-facts",
+    "prompt": "Coffee plants are widely believed to have been first cultivated in which country?",
+    "choices": [
+      "Ethiopia",
+      "Brazil",
+      "Colombia",
+      "Vietnam"
+    ],
+    "answer": "Ethiopia",
+    "relatedCountryId": "ethiopia"
+  },
+  {
+    "id": "fun-maldives",
+    "category": "fun-facts",
+    "prompt": "Which country is famous for being made up of many low-lying coral atolls?",
+    "choices": [
+      "Maldives",
+      "Nepal",
+      "Bolivia",
+      "Mongolia"
+    ],
+    "answer": "Maldives",
+    "relatedCountryId": "maldives"
+  },
+  {
+    "id": "fun-eiffel",
+    "category": "fun-facts",
+    "prompt": "The Eiffel Tower was built for a world's fair in which city?",
+    "choices": [
+      "Paris",
+      "London",
+      "Brussels",
+      "Vienna"
+    ],
+    "answer": "Paris",
+    "relatedCountryId": "france"
+  },
+  {
+    "id": "fun-chile-shape",
+    "category": "fun-facts",
+    "prompt": "Which South American country is known for its long, narrow shape along the Pacific?",
+    "choices": [
+      "Chile",
+      "Peru",
+      "Ecuador",
+      "Uruguay"
+    ],
+    "answer": "Chile",
+    "relatedCountryId": "chile"
+  },
+  {
+    "id": "fun-fuji",
+    "category": "fun-facts",
+    "prompt": "Mount Fuji is a famous peak in which country?",
+    "choices": [
+      "Japan",
+      "China",
+      "South Korea",
+      "Taiwan"
+    ],
+    "answer": "Japan",
+    "relatedCountryId": "japan"
+  },
+  {
+    "id": "fun-table-mountain",
+    "category": "fun-facts",
+    "prompt": "Table Mountain overlooks which South African city?",
+    "choices": [
+      "Cape Town",
+      "Johannesburg",
+      "Durban",
+      "Pretoria"
+    ],
+    "answer": "Cape Town",
+    "relatedCountryId": "south-africa"
+  },
+  {
+    "id": "fun-machu-picchu",
+    "category": "fun-facts",
+    "prompt": "Machu Picchu is located in which country?",
+    "choices": [
+      "Peru",
+      "Bolivia",
+      "Chile",
+      "Ecuador"
+    ],
+    "answer": "Peru",
+    "relatedCountryId": "peru"
+  },
+  {
+    "id": "fun-taj-mahal",
+    "category": "fun-facts",
+    "prompt": "The Taj Mahal is in which country?",
+    "choices": [
+      "India",
+      "Pakistan",
+      "Bangladesh",
+      "Nepal"
+    ],
+    "answer": "India",
+    "relatedCountryId": "india"
+  },
+  {
+    "id": "fun-petra",
+    "category": "fun-facts",
+    "prompt": "The ancient rock-cut city of Petra is in which country?",
+    "choices": [
+      "Jordan",
+      "Egypt",
+      "Syria",
+      "Lebanon"
+    ],
+    "answer": "Jordan",
+    "relatedCountryId": "jordan"
+  },
+  {
+    "id": "fun-aurora-finland",
+    "category": "fun-facts",
+    "prompt": "Which Nordic country is especially known for Lapland aurora tourism?",
+    "choices": [
+      "Finland",
+      "Denmark",
+      "Belgium",
+      "Netherlands"
+    ],
+    "answer": "Finland",
+    "relatedCountryId": "finland"
+  },
+  {
+    "id": "hunt-united-states-1",
+    "category": "geography",
+    "prompt": "Which country spans more time zones than any other single country on Earth?",
+    "choices": [
+      "United States",
+      "China",
+      "Egypt",
+      "India"
+    ],
+    "answer": "United States",
+    "relatedCountryId": "united-states"
+  },
+  {
+    "id": "hunt-united-states-2",
+    "category": "geography",
+    "prompt": "Which country matches this: Roughly 40% of its land area drains into the Mississippi River system?",
+    "choices": [
+      "United States",
+      "China",
+      "Egypt",
+      "India"
+    ],
+    "answer": "United States",
+    "relatedCountryId": "united-states"
+  },
+  {
+    "id": "hunt-united-states-3",
+    "category": "geography",
+    "prompt": "Which country is one of only three nations with a coastline on both the Atlantic and Pacific oceans?",
+    "choices": [
+      "United States",
+      "China",
+      "Egypt",
+      "India"
+    ],
+    "answer": "United States",
+    "relatedCountryId": "united-states"
+  },
+  {
+    "id": "hunt-united-states-4",
+    "category": "fun-facts",
+    "prompt": "Which country's national mammal, the bison, was nearly hunted to extinction in the 19th century?",
+    "choices": [
+      "United States",
+      "China",
+      "Egypt",
+      "India"
+    ],
+    "answer": "United States",
+    "relatedCountryId": "united-states"
+  },
+  {
+    "id": "hunt-united-states-5",
+    "category": "fun-facts",
+    "prompt": "Which country has this trait: more than half of its states have a smaller population than many world capitals alone?",
+    "choices": [
+      "United States",
+      "China",
+      "Egypt",
+      "India"
+    ],
+    "answer": "United States",
+    "relatedCountryId": "united-states"
+  },
+  {
+    "id": "hunt-china-1",
+    "category": "fun-facts",
+    "prompt": "Which country is home to more than 1,400 living languages and dialect groups?",
+    "choices": [
+      "China",
+      "South Korea",
+      "Nigeria",
+      "Iran"
+    ],
+    "answer": "China",
+    "relatedCountryId": "china"
+  },
+  {
+    "id": "hunt-china-2",
+    "category": "geography",
+    "prompt": "Which country matches this: The world's longest man-made waterway still runs through its eastern heartland?",
+    "choices": [
+      "China",
+      "South Korea",
+      "Nigeria",
+      "Iran"
+    ],
+    "answer": "China",
+    "relatedCountryId": "china"
+  },
+  {
+    "id": "hunt-china-3",
+    "category": "geography",
+    "prompt": "Which country shares land borders with 14 countries — more than almost any nation?",
+    "choices": [
+      "China",
+      "South Korea",
+      "Nigeria",
+      "Iran"
+    ],
+    "answer": "China",
+    "relatedCountryId": "china"
+  },
+  {
+    "id": "hunt-china-4",
+    "category": "geography",
+    "prompt": "Which country's territory includes the planet's highest plateau outside the Himalayas?",
+    "choices": [
+      "China",
+      "South Korea",
+      "Nigeria",
+      "Iran"
+    ],
+    "answer": "China",
+    "relatedCountryId": "china"
+  },
+  {
+    "id": "hunt-china-5",
+    "category": "fun-facts",
+    "prompt": "Which country produces more cement in two years than the United States did in the entire 20th century?",
+    "choices": [
+      "China",
+      "South Korea",
+      "Nigeria",
+      "Iran"
+    ],
+    "answer": "China",
+    "relatedCountryId": "china"
+  },
+  {
+    "id": "hunt-russia-1",
+    "category": "geography",
+    "prompt": "Which country crosses 11 time zones — the most of any country?",
+    "choices": [
+      "Russia",
+      "Argentina",
+      "Nigeria",
+      "Iran"
+    ],
+    "answer": "Russia",
+    "relatedCountryId": "russia"
+  },
+  {
+    "id": "hunt-russia-2",
+    "category": "geography",
+    "prompt": "Which country matches this: Lake Baikal inside its borders holds more unfrozen freshwater than all North American lakes combined?",
+    "choices": [
+      "Russia",
+      "Argentina",
+      "Nigeria",
+      "Iran"
+    ],
+    "answer": "Russia",
+    "relatedCountryId": "russia"
+  },
+  {
+    "id": "hunt-russia-3",
+    "category": "fun-facts",
+    "prompt": "Which country matches this: The Trans-Siberian railway crosses nearly 9,300 km of its territory?",
+    "choices": [
+      "Russia",
+      "Argentina",
+      "Nigeria",
+      "Iran"
+    ],
+    "answer": "Russia",
+    "relatedCountryId": "russia"
+  },
+  {
+    "id": "hunt-russia-4",
+    "category": "geography",
+    "prompt": "Which country has both the world's largest forest area and extensive permafrost?",
+    "choices": [
+      "Russia",
+      "Argentina",
+      "Nigeria",
+      "Iran"
+    ],
+    "answer": "Russia",
+    "relatedCountryId": "russia"
+  },
+  {
+    "id": "hunt-russia-5",
+    "category": "geography",
+    "prompt": "Which country's European and Asian halves are divided by the Ural Mountains?",
+    "choices": [
+      "Russia",
+      "Argentina",
+      "Nigeria",
+      "Iran"
+    ],
+    "answer": "Russia",
+    "relatedCountryId": "russia"
+  },
+  {
+    "id": "hunt-brazil-1",
+    "category": "geography",
+    "prompt": "Which country contains roughly 60% of the Amazon rainforest?",
+    "choices": [
+      "Brazil",
+      "South Korea",
+      "Argentina",
+      "United Kingdom"
+    ],
+    "answer": "Brazil",
+    "relatedCountryId": "brazil"
+  },
+  {
+    "id": "hunt-brazil-2",
+    "category": "geography",
+    "prompt": "Which country is the only country in the Americas where Portuguese is the official language?",
+    "choices": [
+      "Brazil",
+      "South Korea",
+      "Argentina",
+      "United Kingdom"
+    ],
+    "answer": "Brazil",
+    "relatedCountryId": "brazil"
+  },
+  {
+    "id": "hunt-brazil-3",
+    "category": "geography",
+    "prompt": "Which country's coastline stretches more than 7,400 km along the Atlantic?",
+    "choices": [
+      "Brazil",
+      "South Korea",
+      "Argentina",
+      "United Kingdom"
+    ],
+    "answer": "Brazil",
+    "relatedCountryId": "brazil"
+  },
+  {
+    "id": "hunt-brazil-4",
+    "category": "geography",
+    "prompt": "Which country shares a border with every South American country except Chile and Ecuador?",
+    "choices": [
+      "Brazil",
+      "South Korea",
+      "Argentina",
+      "United Kingdom"
+    ],
+    "answer": "Brazil",
+    "relatedCountryId": "brazil"
+  },
+  {
+    "id": "hunt-brazil-5",
+    "category": "fun-facts",
+    "prompt": "Which country leads the world in biodiversity of primates and freshwater fish?",
+    "choices": [
+      "Brazil",
+      "South Korea",
+      "Argentina",
+      "United Kingdom"
+    ],
+    "answer": "Brazil",
+    "relatedCountryId": "brazil"
+  },
+  {
+    "id": "hunt-australia-1",
+    "category": "geography",
+    "prompt": "Which country is the only country that is also a continent?",
+    "choices": [
+      "Australia",
+      "Ukraine",
+      "China",
+      "Egypt"
+    ],
+    "answer": "Australia",
+    "relatedCountryId": "australia"
+  },
+  {
+    "id": "hunt-australia-2",
+    "category": "fun-facts",
+    "prompt": "Which country has this trait: more than 80% of its mammals are found nowhere else on Earth?",
+    "choices": [
+      "Australia",
+      "Ukraine",
+      "China",
+      "Egypt"
+    ],
+    "answer": "Australia",
+    "relatedCountryId": "australia"
+  },
+  {
+    "id": "hunt-australia-3",
+    "category": "geography",
+    "prompt": "Which country matches this: The Great Barrier Reef off its northeast coast is visible from space?",
+    "choices": [
+      "Australia",
+      "Ukraine",
+      "China",
+      "Egypt"
+    ],
+    "answer": "Australia",
+    "relatedCountryId": "australia"
+  },
+  {
+    "id": "hunt-australia-4",
+    "category": "geography",
+    "prompt": "Which country matches this: Most of its population lives within 100 km of the coast?",
+    "choices": [
+      "Australia",
+      "Ukraine",
+      "China",
+      "Egypt"
+    ],
+    "answer": "Australia",
+    "relatedCountryId": "australia"
+  },
+  {
+    "id": "hunt-australia-5",
+    "category": "fun-facts",
+    "prompt": "Which country's banknotes are printed on polymer plastic, not cotton paper?",
+    "choices": [
+      "Australia",
+      "Ukraine",
+      "China",
+      "Egypt"
+    ],
+    "answer": "Australia",
+    "relatedCountryId": "australia"
+  },
+  {
+    "id": "hunt-india-1",
+    "category": "fun-facts",
+    "prompt": "Which country has 22 officially recognized languages — the most of any nation?",
+    "choices": [
+      "India",
+      "Saudi Arabia",
+      "South Africa",
+      "Argentina"
+    ],
+    "answer": "India",
+    "relatedCountryId": "india"
+  },
+  {
+    "id": "hunt-india-2",
+    "category": "geography",
+    "prompt": "Which country matches this: The monsoon season delivers most of its annual rainfall in just four months?",
+    "choices": [
+      "India",
+      "Saudi Arabia",
+      "South Africa",
+      "Argentina"
+    ],
+    "answer": "India",
+    "relatedCountryId": "india"
+  },
+  {
+    "id": "hunt-india-3",
+    "category": "fun-facts",
+    "prompt": "Which country is the world's largest producer of milk?",
+    "choices": [
+      "India",
+      "Saudi Arabia",
+      "South Africa",
+      "Argentina"
+    ],
+    "answer": "India",
+    "relatedCountryId": "india"
+  },
+  {
+    "id": "hunt-india-4",
+    "category": "fun-facts",
+    "prompt": "Which country's railway network is one of the largest employers on the planet?",
+    "choices": [
+      "India",
+      "Saudi Arabia",
+      "South Africa",
+      "Argentina"
+    ],
+    "answer": "India",
+    "relatedCountryId": "india"
+  },
+  {
+    "id": "hunt-india-5",
+    "category": "geography",
+    "prompt": "Which country shares the world's highest militarized border with one neighbor to the north?",
+    "choices": [
+      "India",
+      "Saudi Arabia",
+      "South Africa",
+      "Argentina"
+    ],
+    "answer": "India",
+    "relatedCountryId": "india"
+  },
+  {
+    "id": "hunt-canada-1",
+    "category": "geography",
+    "prompt": "Which country has more lakes than the rest of the world combined?",
+    "choices": [
+      "Canada",
+      "Indonesia",
+      "Iran",
+      "Brazil"
+    ],
+    "answer": "Canada",
+    "relatedCountryId": "canada"
+  },
+  {
+    "id": "hunt-canada-2",
+    "category": "geography",
+    "prompt": "Which country's coastline is the longest of any country?",
+    "choices": [
+      "Canada",
+      "Indonesia",
+      "Iran",
+      "Brazil"
+    ],
+    "answer": "Canada",
+    "relatedCountryId": "canada"
+  },
+  {
+    "id": "hunt-canada-3",
+    "category": "fun-facts",
+    "prompt": "Which country is the world's largest producer of maple syrup?",
+    "choices": [
+      "Canada",
+      "Indonesia",
+      "Iran",
+      "Brazil"
+    ],
+    "answer": "Canada",
+    "relatedCountryId": "canada"
+  },
+  {
+    "id": "hunt-canada-4",
+    "category": "geography",
+    "prompt": "Which country has this trait: more than half its land is covered by boreal forest?",
+    "choices": [
+      "Canada",
+      "Indonesia",
+      "Iran",
+      "Brazil"
+    ],
+    "answer": "Canada",
+    "relatedCountryId": "canada"
+  },
+  {
+    "id": "hunt-canada-5",
+    "category": "geography",
+    "prompt": "Which country uses six primary time zones across its width?",
+    "choices": [
+      "Canada",
+      "Indonesia",
+      "Iran",
+      "Brazil"
+    ],
+    "answer": "Canada",
+    "relatedCountryId": "canada"
+  },
+  {
+    "id": "hunt-argentina-1",
+    "category": "geography",
+    "prompt": "Which country is the world's largest Spanish-speaking country by area?",
+    "choices": [
+      "Argentina",
+      "Colombia",
+      "Saudi Arabia",
+      "South Africa"
+    ],
+    "answer": "Argentina",
+    "relatedCountryId": "argentina"
+  },
+  {
+    "id": "hunt-argentina-2",
+    "category": "geography",
+    "prompt": "Which country matches this: Patagonia in its south is home to glaciers that feed southern oceans?",
+    "choices": [
+      "Argentina",
+      "Colombia",
+      "Saudi Arabia",
+      "South Africa"
+    ],
+    "answer": "Argentina",
+    "relatedCountryId": "argentina"
+  },
+  {
+    "id": "hunt-argentina-3",
+    "category": "fun-facts",
+    "prompt": "Which country was among the first countries to adopt a national dinosaur heritage site?",
+    "choices": [
+      "Argentina",
+      "Colombia",
+      "Saudi Arabia",
+      "South Africa"
+    ],
+    "answer": "Argentina",
+    "relatedCountryId": "argentina"
+  },
+  {
+    "id": "hunt-argentina-4",
+    "category": "pop-culture",
+    "prompt": "Which country matches this: The tango music tradition emerged in its port cities in the late 1800s?",
+    "choices": [
+      "Argentina",
+      "Colombia",
+      "Saudi Arabia",
+      "South Africa"
+    ],
+    "answer": "Argentina",
+    "relatedCountryId": "argentina"
+  },
+  {
+    "id": "hunt-argentina-5",
+    "category": "geography",
+    "prompt": "Which country claims sovereignty over a slice of Antarctica larger than its mainland?",
+    "choices": [
+      "Argentina",
+      "Colombia",
+      "Saudi Arabia",
+      "South Africa"
+    ],
+    "answer": "Argentina",
+    "relatedCountryId": "argentina"
+  },
+  {
+    "id": "hunt-mexico-1",
+    "category": "world-events",
+    "prompt": "Which country introduced chocolate, chilies, and corn to the world through trade?",
+    "choices": [
+      "Mexico",
+      "Australia",
+      "Saudi Arabia",
+      "South Africa"
+    ],
+    "answer": "Mexico",
+    "relatedCountryId": "mexico"
+  },
+  {
+    "id": "hunt-mexico-2",
+    "category": "geography",
+    "prompt": "Which country sits on the Ring of Fire with more than 40 active volcanoes?",
+    "choices": [
+      "Mexico",
+      "Australia",
+      "Saudi Arabia",
+      "South Africa"
+    ],
+    "answer": "Mexico",
+    "relatedCountryId": "mexico"
+  },
+  {
+    "id": "hunt-mexico-3",
+    "category": "fun-facts",
+    "prompt": "Which country matches this: The monarch butterfly migrates thousands of miles to its central highlands?",
+    "choices": [
+      "Mexico",
+      "Australia",
+      "Saudi Arabia",
+      "South Africa"
+    ],
+    "answer": "Mexico",
+    "relatedCountryId": "mexico"
+  },
+  {
+    "id": "hunt-mexico-4",
+    "category": "geography",
+    "prompt": "Which country is the world's largest Spanish-speaking country by population?",
+    "choices": [
+      "Mexico",
+      "Australia",
+      "Saudi Arabia",
+      "South Africa"
+    ],
+    "answer": "Mexico",
+    "relatedCountryId": "mexico"
+  },
+  {
+    "id": "hunt-mexico-5",
+    "category": "world-events",
+    "prompt": "Which country matches this: Ancient civilizations here developed one of the earliest writing systems in the Americas?",
+    "choices": [
+      "Mexico",
+      "Australia",
+      "Saudi Arabia",
+      "South Africa"
+    ],
+    "answer": "Mexico",
+    "relatedCountryId": "mexico"
+  },
+  {
+    "id": "hunt-france-1",
+    "category": "geography",
+    "prompt": "Which country has the most time zones of any European country due to overseas territories?",
+    "choices": [
+      "France",
+      "Nigeria",
+      "United Kingdom",
+      "South Korea"
+    ],
+    "answer": "France",
+    "relatedCountryId": "france"
+  },
+  {
+    "id": "hunt-france-2",
+    "category": "fun-facts",
+    "prompt": "Which country's high-speed rail network carries more passengers than many national airlines?",
+    "choices": [
+      "France",
+      "Nigeria",
+      "United Kingdom",
+      "South Korea"
+    ],
+    "answer": "France",
+    "relatedCountryId": "france"
+  },
+  {
+    "id": "hunt-france-3",
+    "category": "fun-facts",
+    "prompt": "Which country produces more than 400 distinct cheese varieties?",
+    "choices": [
+      "France",
+      "Nigeria",
+      "United Kingdom",
+      "South Korea"
+    ],
+    "answer": "France",
+    "relatedCountryId": "france"
+  },
+  {
+    "id": "hunt-france-4",
+    "category": "pop-culture",
+    "prompt": "Which country matches this: The world's most visited art museum sits in its capital?",
+    "choices": [
+      "France",
+      "Nigeria",
+      "United Kingdom",
+      "South Korea"
+    ],
+    "answer": "France",
+    "relatedCountryId": "france"
+  },
+  {
+    "id": "hunt-france-5",
+    "category": "fun-facts",
+    "prompt": "Which country is the largest agricultural producer in the European Union?",
+    "choices": [
+      "France",
+      "Nigeria",
+      "United Kingdom",
+      "South Korea"
+    ],
+    "answer": "France",
+    "relatedCountryId": "france"
+  },
+  {
+    "id": "hunt-germany-1",
+    "category": "fun-facts",
+    "prompt": "Which country has more than 1,500 different types of sausage?",
+    "choices": [
+      "Germany",
+      "Australia",
+      "South Korea",
+      "United Kingdom"
+    ],
+    "answer": "Germany",
+    "relatedCountryId": "germany"
+  },
+  {
+    "id": "hunt-germany-2",
+    "category": "geography",
+    "prompt": "Which country matches this: Forests cover roughly one-third of its land area?",
+    "choices": [
+      "Germany",
+      "Australia",
+      "South Korea",
+      "United Kingdom"
+    ],
+    "answer": "Germany",
+    "relatedCountryId": "germany"
+  },
+  {
+    "id": "hunt-germany-3",
+    "category": "fun-facts",
+    "prompt": "Which country is the world's third-largest exporter of goods?",
+    "choices": [
+      "Germany",
+      "Australia",
+      "South Korea",
+      "United Kingdom"
+    ],
+    "answer": "Germany",
+    "relatedCountryId": "germany"
+  },
+  {
+    "id": "hunt-germany-4",
+    "category": "fun-facts",
+    "prompt": "Which country matches this: The autobahn network famously has long stretches without a speed limit?",
+    "choices": [
+      "Germany",
+      "Australia",
+      "South Korea",
+      "United Kingdom"
+    ],
+    "answer": "Germany",
+    "relatedCountryId": "germany"
+  },
+  {
+    "id": "hunt-germany-5",
+    "category": "geography",
+    "prompt": "Which country shares borders with nine countries — the most of any EU member?",
+    "choices": [
+      "Germany",
+      "Australia",
+      "South Korea",
+      "United Kingdom"
+    ],
+    "answer": "Germany",
+    "relatedCountryId": "germany"
+  },
+  {
+    "id": "hunt-united-kingdom-1",
+    "category": "geography",
+    "prompt": "Which country is made up of four distinct countries under one crown?",
+    "choices": [
+      "United Kingdom",
+      "China",
+      "Egypt",
+      "India"
+    ],
+    "answer": "United Kingdom",
+    "relatedCountryId": "united-kingdom"
+  },
+  {
+    "id": "hunt-united-kingdom-2",
+    "category": "geography",
+    "prompt": "Which country matches this: No point in it is more than about 120 km from the sea?",
+    "choices": [
+      "United Kingdom",
+      "China",
+      "Egypt",
+      "India"
+    ],
+    "answer": "United Kingdom",
+    "relatedCountryId": "united-kingdom"
+  },
+  {
+    "id": "hunt-united-kingdom-3",
+    "category": "world-events",
+    "prompt": "Which country was the first nation to industrialize at scale in the 18th century?",
+    "choices": [
+      "United Kingdom",
+      "China",
+      "Egypt",
+      "India"
+    ],
+    "answer": "United Kingdom",
+    "relatedCountryId": "united-kingdom"
+  },
+  {
+    "id": "hunt-united-kingdom-4",
+    "category": "fun-facts",
+    "prompt": "Which country's legal system split into separate traditions centuries ago in different regions?",
+    "choices": [
+      "United Kingdom",
+      "China",
+      "Egypt",
+      "India"
+    ],
+    "answer": "United Kingdom",
+    "relatedCountryId": "united-kingdom"
+  },
+  {
+    "id": "hunt-united-kingdom-5",
+    "category": "fun-facts",
+    "prompt": "Which country operates more offshore wind capacity than any other country?",
+    "choices": [
+      "United Kingdom",
+      "China",
+      "Egypt",
+      "India"
+    ],
+    "answer": "United Kingdom",
+    "relatedCountryId": "united-kingdom"
+  },
+  {
+    "id": "hunt-italy-1",
+    "category": "fun-facts",
+    "prompt": "Which country has more UNESCO World Heritage sites than any other country?",
+    "choices": [
+      "Italy",
+      "Germany",
+      "Indonesia",
+      "Vietnam"
+    ],
+    "answer": "Italy",
+    "relatedCountryId": "italy"
+  },
+  {
+    "id": "hunt-italy-2",
+    "category": "fun-facts",
+    "prompt": "Which country is the world's largest wine producer by volume?",
+    "choices": [
+      "Italy",
+      "Germany",
+      "Indonesia",
+      "Vietnam"
+    ],
+    "answer": "Italy",
+    "relatedCountryId": "italy"
+  },
+  {
+    "id": "hunt-italy-3",
+    "category": "geography",
+    "prompt": "Which country matches this: Active volcanoes still shape life in parts of its south?",
+    "choices": [
+      "Italy",
+      "Germany",
+      "Indonesia",
+      "Vietnam"
+    ],
+    "answer": "Italy",
+    "relatedCountryId": "italy"
+  },
+  {
+    "id": "hunt-italy-4",
+    "category": "geography",
+    "prompt": "Which country matches this: The boot-shaped peninsula extends deep into the Mediterranean?",
+    "choices": [
+      "Italy",
+      "Germany",
+      "Indonesia",
+      "Vietnam"
+    ],
+    "answer": "Italy",
+    "relatedCountryId": "italy"
+  },
+  {
+    "id": "hunt-italy-5",
+    "category": "world-events",
+    "prompt": "Which country was a patchwork of city-states for centuries before unification in 1861?",
+    "choices": [
+      "Italy",
+      "Germany",
+      "Indonesia",
+      "Vietnam"
+    ],
+    "answer": "Italy",
+    "relatedCountryId": "italy"
+  },
+  {
+    "id": "hunt-spain-1",
+    "category": "fun-facts",
+    "prompt": "Which country produces nearly half the world's olive oil?",
+    "choices": [
+      "Spain",
+      "Germany",
+      "Argentina",
+      "Saudi Arabia"
+    ],
+    "answer": "Spain",
+    "relatedCountryId": "spain"
+  },
+  {
+    "id": "hunt-spain-2",
+    "category": "fun-facts",
+    "prompt": "Which country matches this: The siesta tradition reflects its hot inland summer climate?",
+    "choices": [
+      "Spain",
+      "Germany",
+      "Argentina",
+      "Saudi Arabia"
+    ],
+    "answer": "Spain",
+    "relatedCountryId": "spain"
+  },
+  {
+    "id": "hunt-spain-3",
+    "category": "world-events",
+    "prompt": "Which country was a global empire whose currency circulated across four continents?",
+    "choices": [
+      "Spain",
+      "Germany",
+      "Argentina",
+      "Saudi Arabia"
+    ],
+    "answer": "Spain",
+    "relatedCountryId": "spain"
+  },
+  {
+    "id": "hunt-spain-4",
+    "category": "pop-culture",
+    "prompt": "Which country matches this: Flamenco music and dance emerged from its southern Andalusian region?",
+    "choices": [
+      "Spain",
+      "Germany",
+      "Argentina",
+      "Saudi Arabia"
+    ],
+    "answer": "Spain",
+    "relatedCountryId": "spain"
+  },
+  {
+    "id": "hunt-spain-5",
+    "category": "geography",
+    "prompt": "Which country shares a land border with only one other European country besides Portugal?",
+    "choices": [
+      "Spain",
+      "Germany",
+      "Argentina",
+      "Saudi Arabia"
+    ],
+    "answer": "Spain",
+    "relatedCountryId": "spain"
+  },
+  {
+    "id": "hunt-japan-1",
+    "category": "geography",
+    "prompt": "Which country sits on the junction of four tectonic plates?",
+    "choices": [
+      "Japan",
+      "France",
+      "Colombia",
+      "Mexico"
+    ],
+    "answer": "Japan",
+    "relatedCountryId": "japan"
+  },
+  {
+    "id": "hunt-japan-2",
+    "category": "geography",
+    "prompt": "Which country has this trait: more than 70% of its land is mountainous and forested?",
+    "choices": [
+      "Japan",
+      "France",
+      "Colombia",
+      "Mexico"
+    ],
+    "answer": "Japan",
+    "relatedCountryId": "japan"
+  },
+  {
+    "id": "hunt-japan-3",
+    "category": "fun-facts",
+    "prompt": "Which country has the world's highest density of vending machines per capita?",
+    "choices": [
+      "Japan",
+      "France",
+      "Colombia",
+      "Mexico"
+    ],
+    "answer": "Japan",
+    "relatedCountryId": "japan"
+  },
+  {
+    "id": "hunt-japan-4",
+    "category": "fun-facts",
+    "prompt": "Which country matches this: Shinkansen bullet trains have run with almost no fatal accidents for decades?",
+    "choices": [
+      "Japan",
+      "France",
+      "Colombia",
+      "Mexico"
+    ],
+    "answer": "Japan",
+    "relatedCountryId": "japan"
+  },
+  {
+    "id": "hunt-japan-5",
+    "category": "fun-facts",
+    "prompt": "Which country's population has one of the highest life expectancies on Earth?",
+    "choices": [
+      "Japan",
+      "France",
+      "Colombia",
+      "Mexico"
+    ],
+    "answer": "Japan",
+    "relatedCountryId": "japan"
+  },
+  {
+    "id": "hunt-south-africa-1",
+    "category": "geography",
+    "prompt": "Which country has three capital cities, each serving a different branch of government?",
+    "choices": [
+      "South Africa",
+      "Brazil",
+      "Canada",
+      "United Kingdom"
+    ],
+    "answer": "South Africa",
+    "relatedCountryId": "south-africa"
+  },
+  {
+    "id": "hunt-south-africa-2",
+    "category": "world-events",
+    "prompt": "Which country is the only African nation in the G20?",
+    "choices": [
+      "South Africa",
+      "Brazil",
+      "Canada",
+      "United Kingdom"
+    ],
+    "answer": "South Africa",
+    "relatedCountryId": "south-africa"
+  },
+  {
+    "id": "hunt-south-africa-3",
+    "category": "fun-facts",
+    "prompt": "Which country matches this: The Cape floral region here has more plant species than most entire continents?",
+    "choices": [
+      "South Africa",
+      "Brazil",
+      "Canada",
+      "United Kingdom"
+    ],
+    "answer": "South Africa",
+    "relatedCountryId": "south-africa"
+  },
+  {
+    "id": "hunt-south-africa-4",
+    "category": "fun-facts",
+    "prompt": "Which country mines a large share of the world's platinum and chromium?",
+    "choices": [
+      "South Africa",
+      "Brazil",
+      "Canada",
+      "United Kingdom"
+    ],
+    "answer": "South Africa",
+    "relatedCountryId": "south-africa"
+  },
+  {
+    "id": "hunt-south-africa-5",
+    "category": "fun-facts",
+    "prompt": "Which country matches this: Eleven official languages reflect its diverse population?",
+    "choices": [
+      "South Africa",
+      "Brazil",
+      "Canada",
+      "United Kingdom"
+    ],
+    "answer": "South Africa",
+    "relatedCountryId": "south-africa"
+  },
+  {
+    "id": "hunt-egypt-1",
+    "category": "geography",
+    "prompt": "Which country has this trait: more than 95% of its people live along the Nile River corridor?",
+    "choices": [
+      "Egypt",
+      "United States",
+      "South Korea",
+      "Brazil"
+    ],
+    "answer": "Egypt",
+    "relatedCountryId": "egypt"
+  },
+  {
+    "id": "hunt-egypt-2",
+    "category": "geography",
+    "prompt": "Which country controls the Suez Canal, a shortcut between two oceans?",
+    "choices": [
+      "Egypt",
+      "United States",
+      "South Korea",
+      "Brazil"
+    ],
+    "answer": "Egypt",
+    "relatedCountryId": "egypt"
+  },
+  {
+    "id": "hunt-egypt-3",
+    "category": "world-events",
+    "prompt": "Which country matches this: Ancient papyrus from here was among humanity's first writing surfaces?",
+    "choices": [
+      "Egypt",
+      "United States",
+      "South Korea",
+      "Brazil"
+    ],
+    "answer": "Egypt",
+    "relatedCountryId": "egypt"
+  },
+  {
+    "id": "hunt-egypt-4",
+    "category": "geography",
+    "prompt": "Which country matches this: The Sahara covers most of its land, leaving a thin green strip along one river?",
+    "choices": [
+      "Egypt",
+      "United States",
+      "South Korea",
+      "Brazil"
+    ],
+    "answer": "Egypt",
+    "relatedCountryId": "egypt"
+  },
+  {
+    "id": "hunt-egypt-5",
+    "category": "geography",
+    "prompt": "Which country is the most populous country in the Arab world?",
+    "choices": [
+      "Egypt",
+      "United States",
+      "South Korea",
+      "Brazil"
+    ],
+    "answer": "Egypt",
+    "relatedCountryId": "egypt"
+  },
+  {
+    "id": "hunt-nigeria-1",
+    "category": "geography",
+    "prompt": "Which country is Africa's most populous country and has the largest economy on the continent?",
+    "choices": [
+      "Nigeria",
+      "United Kingdom",
+      "Ukraine",
+      "Germany"
+    ],
+    "answer": "Nigeria",
+    "relatedCountryId": "nigeria"
+  },
+  {
+    "id": "hunt-nigeria-2",
+    "category": "pop-culture",
+    "prompt": "Which country matches this: Nollywood here produces more films per year than Hollywood?",
+    "choices": [
+      "Nigeria",
+      "United Kingdom",
+      "Ukraine",
+      "Germany"
+    ],
+    "answer": "Nigeria",
+    "relatedCountryId": "nigeria"
+  },
+  {
+    "id": "hunt-nigeria-3",
+    "category": "geography",
+    "prompt": "Which country matches this: The Niger River delta in its south is one of the world's largest wetlands?",
+    "choices": [
+      "Nigeria",
+      "United Kingdom",
+      "Ukraine",
+      "Germany"
+    ],
+    "answer": "Nigeria",
+    "relatedCountryId": "nigeria"
+  },
+  {
+    "id": "hunt-nigeria-4",
+    "category": "fun-facts",
+    "prompt": "Which country has over 500 indigenous languages still spoken today?",
+    "choices": [
+      "Nigeria",
+      "United Kingdom",
+      "Ukraine",
+      "Germany"
+    ],
+    "answer": "Nigeria",
+    "relatedCountryId": "nigeria"
+  },
+  {
+    "id": "hunt-nigeria-5",
+    "category": "fun-facts",
+    "prompt": "Which country is a major exporter of crude oil from its coastal shelf?",
+    "choices": [
+      "Nigeria",
+      "United Kingdom",
+      "Ukraine",
+      "Germany"
+    ],
+    "answer": "Nigeria",
+    "relatedCountryId": "nigeria"
+  },
+  {
+    "id": "hunt-turkey-1",
+    "category": "geography",
+    "prompt": "Which country straddles two continents separated by the Bosphorus strait?",
+    "choices": [
+      "Turkey",
+      "Mexico",
+      "Norway",
+      "United Kingdom"
+    ],
+    "answer": "Turkey",
+    "relatedCountryId": "turkey"
+  },
+  {
+    "id": "hunt-turkey-2",
+    "category": "fun-facts",
+    "prompt": "Which country is the world's largest producer of hazelnuts?",
+    "choices": [
+      "Turkey",
+      "Mexico",
+      "Norway",
+      "United Kingdom"
+    ],
+    "answer": "Turkey",
+    "relatedCountryId": "turkey"
+  },
+  {
+    "id": "hunt-turkey-3",
+    "category": "world-events",
+    "prompt": "Which country matches this: The ancient city of Troy was excavated on its northwest coast?",
+    "choices": [
+      "Turkey",
+      "Mexico",
+      "Norway",
+      "United Kingdom"
+    ],
+    "answer": "Turkey",
+    "relatedCountryId": "turkey"
+  },
+  {
+    "id": "hunt-turkey-4",
+    "category": "world-events",
+    "prompt": "Which country is home to more than 3 million refugees — among the highest globally?",
+    "choices": [
+      "Turkey",
+      "Mexico",
+      "Norway",
+      "United Kingdom"
+    ],
+    "answer": "Turkey",
+    "relatedCountryId": "turkey"
+  },
+  {
+    "id": "hunt-turkey-5",
+    "category": "fun-facts",
+    "prompt": "Which country matches this: Hot-air balloon tourism thrives over its central volcanic landscape?",
+    "choices": [
+      "Turkey",
+      "Mexico",
+      "Norway",
+      "United Kingdom"
+    ],
+    "answer": "Turkey",
+    "relatedCountryId": "turkey"
+  },
+  {
+    "id": "hunt-indonesia-1",
+    "category": "geography",
+    "prompt": "Which country is the world's largest archipelago nation with over 17,000 islands?",
+    "choices": [
+      "Indonesia",
+      "China",
+      "Egypt",
+      "India"
+    ],
+    "answer": "Indonesia",
+    "relatedCountryId": "indonesia"
+  },
+  {
+    "id": "hunt-indonesia-2",
+    "category": "fun-facts",
+    "prompt": "Which country is the most populous Muslim-majority country on Earth?",
+    "choices": [
+      "Indonesia",
+      "China",
+      "Egypt",
+      "India"
+    ],
+    "answer": "Indonesia",
+    "relatedCountryId": "indonesia"
+  },
+  {
+    "id": "hunt-indonesia-3",
+    "category": "fun-facts",
+    "prompt": "Which country matches this: The Komodo dragon is found only on a few of its islands?",
+    "choices": [
+      "Indonesia",
+      "China",
+      "Egypt",
+      "India"
+    ],
+    "answer": "Indonesia",
+    "relatedCountryId": "indonesia"
+  },
+  {
+    "id": "hunt-indonesia-4",
+    "category": "geography",
+    "prompt": "Which country sits on the Pacific Ring of Fire with frequent volcanic activity?",
+    "choices": [
+      "Indonesia",
+      "China",
+      "Egypt",
+      "India"
+    ],
+    "answer": "Indonesia",
+    "relatedCountryId": "indonesia"
+  },
+  {
+    "id": "hunt-indonesia-5",
+    "category": "world-events",
+    "prompt": "Which country was once the world's largest producer of nutmeg and cloves?",
+    "choices": [
+      "Indonesia",
+      "China",
+      "Egypt",
+      "India"
+    ],
+    "answer": "Indonesia",
+    "relatedCountryId": "indonesia"
+  },
+  {
+    "id": "hunt-saudi-arabia-1",
+    "category": "geography",
+    "prompt": "Which country matches this: Rub' al Khali — the Empty Quarter — covers much of its south?",
+    "choices": [
+      "Saudi Arabia",
+      "Ukraine",
+      "Germany",
+      "Colombia"
+    ],
+    "answer": "Saudi Arabia",
+    "relatedCountryId": "saudi-arabia"
+  },
+  {
+    "id": "hunt-saudi-arabia-2",
+    "category": "fun-facts",
+    "prompt": "Which country holds roughly one-fifth of the world's proven oil reserves?",
+    "choices": [
+      "Saudi Arabia",
+      "Ukraine",
+      "Germany",
+      "Colombia"
+    ],
+    "answer": "Saudi Arabia",
+    "relatedCountryId": "saudi-arabia"
+  },
+  {
+    "id": "hunt-saudi-arabia-3",
+    "category": "geography",
+    "prompt": "Which country has no permanent rivers — only seasonal wadis?",
+    "choices": [
+      "Saudi Arabia",
+      "Ukraine",
+      "Germany",
+      "Colombia"
+    ],
+    "answer": "Saudi Arabia",
+    "relatedCountryId": "saudi-arabia"
+  },
+  {
+    "id": "hunt-saudi-arabia-4",
+    "category": "world-events",
+    "prompt": "Which country matches this: Islam's two holiest cities lie within its borders?",
+    "choices": [
+      "Saudi Arabia",
+      "Ukraine",
+      "Germany",
+      "Colombia"
+    ],
+    "answer": "Saudi Arabia",
+    "relatedCountryId": "saudi-arabia"
+  },
+  {
+    "id": "hunt-saudi-arabia-5",
+    "category": "fun-facts",
+    "prompt": "Which country is building a linear desert city planned to run 170 km long?",
+    "choices": [
+      "Saudi Arabia",
+      "Ukraine",
+      "Germany",
+      "Colombia"
+    ],
+    "answer": "Saudi Arabia",
+    "relatedCountryId": "saudi-arabia"
+  },
+  {
+    "id": "hunt-iran-1",
+    "category": "world-events",
+    "prompt": "Which country has never been colonized despite centuries of foreign influence?",
+    "choices": [
+      "Iran",
+      "Brazil",
+      "Canada",
+      "France"
+    ],
+    "answer": "Iran",
+    "relatedCountryId": "iran"
+  },
+  {
+    "id": "hunt-iran-2",
+    "category": "pop-culture",
+    "prompt": "Which country matches this: Persian carpets from here have been traded along Silk Road routes for millennia?",
+    "choices": [
+      "Iran",
+      "Brazil",
+      "Canada",
+      "France"
+    ],
+    "answer": "Iran",
+    "relatedCountryId": "iran"
+  },
+  {
+    "id": "hunt-iran-3",
+    "category": "fun-facts",
+    "prompt": "Which country holds about 10% of the world's proven oil reserves?",
+    "choices": [
+      "Iran",
+      "Brazil",
+      "Canada",
+      "France"
+    ],
+    "answer": "Iran",
+    "relatedCountryId": "iran"
+  },
+  {
+    "id": "hunt-iran-4",
+    "category": "geography",
+    "prompt": "Which country matches this: The Zagros Mountains run along much of its western spine?",
+    "choices": [
+      "Iran",
+      "Brazil",
+      "Canada",
+      "France"
+    ],
+    "answer": "Iran",
+    "relatedCountryId": "iran"
+  },
+  {
+    "id": "hunt-iran-5",
+    "category": "pop-culture",
+    "prompt": "Which country matches this: Nowruz, the Persian New Year, is celebrated by millions across the region?",
+    "choices": [
+      "Iran",
+      "Brazil",
+      "Canada",
+      "France"
+    ],
+    "answer": "Iran",
+    "relatedCountryId": "iran"
+  },
+  {
+    "id": "hunt-pakistan-1",
+    "category": "geography",
+    "prompt": "Which country is home to five of the world's fourteen highest peaks?",
+    "choices": [
+      "Pakistan",
+      "Argentina",
+      "United Kingdom",
+      "Colombia"
+    ],
+    "answer": "Pakistan",
+    "relatedCountryId": "pakistan"
+  },
+  {
+    "id": "hunt-pakistan-2",
+    "category": "world-events",
+    "prompt": "Which country matches this: The Indus River civilization here dates back over 4,000 years?",
+    "choices": [
+      "Pakistan",
+      "Argentina",
+      "United Kingdom",
+      "Colombia"
+    ],
+    "answer": "Pakistan",
+    "relatedCountryId": "pakistan"
+  },
+  {
+    "id": "hunt-pakistan-3",
+    "category": "world-events",
+    "prompt": "Which country became the first Muslim-majority nation with a nuclear arsenal?",
+    "choices": [
+      "Pakistan",
+      "Argentina",
+      "United Kingdom",
+      "Colombia"
+    ],
+    "answer": "Pakistan",
+    "relatedCountryId": "pakistan"
+  },
+  {
+    "id": "hunt-pakistan-4",
+    "category": "geography",
+    "prompt": "Which country matches this: K2, the world's second-highest mountain, straddles its northern border?",
+    "choices": [
+      "Pakistan",
+      "Argentina",
+      "United Kingdom",
+      "Colombia"
+    ],
+    "answer": "Pakistan",
+    "relatedCountryId": "pakistan"
+  },
+  {
+    "id": "hunt-pakistan-5",
+    "category": "fun-facts",
+    "prompt": "Which country produces more than half the world's footballs by hand-stitching?",
+    "choices": [
+      "Pakistan",
+      "Argentina",
+      "United Kingdom",
+      "Colombia"
+    ],
+    "answer": "Pakistan",
+    "relatedCountryId": "pakistan"
+  },
+  {
+    "id": "hunt-thailand-1",
+    "category": "world-events",
+    "prompt": "Which country is the only Southeast Asian nation never colonized by Europe?",
+    "choices": [
+      "Thailand",
+      "Canada",
+      "Vietnam",
+      "France"
+    ],
+    "answer": "Thailand",
+    "relatedCountryId": "thailand"
+  },
+  {
+    "id": "hunt-thailand-2",
+    "category": "geography",
+    "prompt": "Which country matches this: Rice paddies cover much of its central floodplain?",
+    "choices": [
+      "Thailand",
+      "Canada",
+      "Vietnam",
+      "France"
+    ],
+    "answer": "Thailand",
+    "relatedCountryId": "thailand"
+  },
+  {
+    "id": "hunt-thailand-3",
+    "category": "world-events",
+    "prompt": "Which country was known internationally as Siam until 1939?",
+    "choices": [
+      "Thailand",
+      "Canada",
+      "Vietnam",
+      "France"
+    ],
+    "answer": "Thailand",
+    "relatedCountryId": "thailand"
+  },
+  {
+    "id": "hunt-thailand-4",
+    "category": "fun-facts",
+    "prompt": "Which country matches this: Bangkok's canal network earned it the nickname 'Venice of the East'?",
+    "choices": [
+      "Thailand",
+      "Canada",
+      "Vietnam",
+      "France"
+    ],
+    "answer": "Thailand",
+    "relatedCountryId": "thailand"
+  },
+  {
+    "id": "hunt-thailand-5",
+    "category": "fun-facts",
+    "prompt": "Which country is the world's largest exporter of rice by value?",
+    "choices": [
+      "Thailand",
+      "Canada",
+      "Vietnam",
+      "France"
+    ],
+    "answer": "Thailand",
+    "relatedCountryId": "thailand"
+  },
+  {
+    "id": "hunt-vietnam-1",
+    "category": "fun-facts",
+    "prompt": "Which country is the world's second-largest coffee exporter?",
+    "choices": [
+      "Vietnam",
+      "United States",
+      "China",
+      "Egypt"
+    ],
+    "answer": "Vietnam",
+    "relatedCountryId": "vietnam"
+  },
+  {
+    "id": "hunt-vietnam-2",
+    "category": "geography",
+    "prompt": "Which country matches this: The Mekong Delta in its south is a maze of rivers and rice fields?",
+    "choices": [
+      "Vietnam",
+      "United States",
+      "China",
+      "Egypt"
+    ],
+    "answer": "Vietnam",
+    "relatedCountryId": "vietnam"
+  },
+  {
+    "id": "hunt-vietnam-3",
+    "category": "fun-facts",
+    "prompt": "Which country has one of the fastest-growing economies in Southeast Asia?",
+    "choices": [
+      "Vietnam",
+      "United States",
+      "China",
+      "Egypt"
+    ],
+    "answer": "Vietnam",
+    "relatedCountryId": "vietnam"
+  },
+  {
+    "id": "hunt-vietnam-4",
+    "category": "geography",
+    "prompt": "Which country matches this: Ha Long Bay's limestone karsts draw millions of visitors?",
+    "choices": [
+      "Vietnam",
+      "United States",
+      "China",
+      "Egypt"
+    ],
+    "answer": "Vietnam",
+    "relatedCountryId": "vietnam"
+  },
+  {
+    "id": "hunt-vietnam-5",
+    "category": "fun-facts",
+    "prompt": "Which country matches this: Motorbikes outnumber cars in its major cities by a wide margin?",
+    "choices": [
+      "Vietnam",
+      "United States",
+      "China",
+      "Egypt"
+    ],
+    "answer": "Vietnam",
+    "relatedCountryId": "vietnam"
+  },
+  {
+    "id": "hunt-south-korea-1",
+    "category": "fun-facts",
+    "prompt": "Which country has the world's fastest average internet speeds?",
+    "choices": [
+      "South Korea",
+      "France",
+      "Mexico",
+      "Norway"
+    ],
+    "answer": "South Korea",
+    "relatedCountryId": "south-korea"
+  },
+  {
+    "id": "hunt-south-korea-2",
+    "category": "pop-culture",
+    "prompt": "Which country matches this: K-pop and K-drama exports generate billions in cultural revenue?",
+    "choices": [
+      "South Korea",
+      "France",
+      "Mexico",
+      "Norway"
+    ],
+    "answer": "South Korea",
+    "relatedCountryId": "south-korea"
+  },
+  {
+    "id": "hunt-south-korea-3",
+    "category": "geography",
+    "prompt": "Which country has this trait: more than 70% of its land is mountainous?",
+    "choices": [
+      "South Korea",
+      "France",
+      "Mexico",
+      "Norway"
+    ],
+    "answer": "South Korea",
+    "relatedCountryId": "south-korea"
+  },
+  {
+    "id": "hunt-south-korea-4",
+    "category": "world-events",
+    "prompt": "Which country transformed from war devastation to a high-tech economy in one generation?",
+    "choices": [
+      "South Korea",
+      "France",
+      "Mexico",
+      "Norway"
+    ],
+    "answer": "South Korea",
+    "relatedCountryId": "south-korea"
+  },
+  {
+    "id": "hunt-south-korea-5",
+    "category": "pop-culture",
+    "prompt": "Which country matches this: Kimchi, fermented vegetables, is served with nearly every meal?",
+    "choices": [
+      "South Korea",
+      "France",
+      "Mexico",
+      "Norway"
+    ],
+    "answer": "South Korea",
+    "relatedCountryId": "south-korea"
+  },
+  {
+    "id": "hunt-colombia-1",
+    "category": "fun-facts",
+    "prompt": "Which country is the world's leading exporter of emeralds?",
+    "choices": [
+      "Colombia",
+      "Argentina",
+      "Brazil",
+      "Canada"
+    ],
+    "answer": "Colombia",
+    "relatedCountryId": "colombia"
+  },
+  {
+    "id": "hunt-colombia-2",
+    "category": "fun-facts",
+    "prompt": "Which country is one of only 17 megadiverse countries on Earth?",
+    "choices": [
+      "Colombia",
+      "Argentina",
+      "Brazil",
+      "Canada"
+    ],
+    "answer": "Colombia",
+    "relatedCountryId": "colombia"
+  },
+  {
+    "id": "hunt-colombia-3",
+    "category": "fun-facts",
+    "prompt": "Which country matches this: Coffee from its Andean slopes is prized worldwide?",
+    "choices": [
+      "Colombia",
+      "Argentina",
+      "Brazil",
+      "Canada"
+    ],
+    "answer": "Colombia",
+    "relatedCountryId": "colombia"
+  },
+  {
+    "id": "hunt-colombia-4",
+    "category": "geography",
+    "prompt": "Which country is the only South American country with coastlines on two oceans?",
+    "choices": [
+      "Colombia",
+      "Argentina",
+      "Brazil",
+      "Canada"
+    ],
+    "answer": "Colombia",
+    "relatedCountryId": "colombia"
+  },
+  {
+    "id": "hunt-colombia-5",
+    "category": "geography",
+    "prompt": "Which country matches this: The Amazon rainforest covers roughly a third of its territory?",
+    "choices": [
+      "Colombia",
+      "Argentina",
+      "Brazil",
+      "Canada"
+    ],
+    "answer": "Colombia",
+    "relatedCountryId": "colombia"
+  },
+  {
+    "id": "hunt-poland-1",
+    "category": "fun-facts",
+    "prompt": "Which country is the European Union's largest producer of apples?",
+    "choices": [
+      "Poland",
+      "Australia",
+      "Iran",
+      "Ukraine"
+    ],
+    "answer": "Poland",
+    "relatedCountryId": "poland"
+  },
+  {
+    "id": "hunt-poland-2",
+    "category": "fun-facts",
+    "prompt": "Which country matches this: Medieval salt mines here are UNESCO-listed underground cathedrals?",
+    "choices": [
+      "Poland",
+      "Australia",
+      "Iran",
+      "Ukraine"
+    ],
+    "answer": "Poland",
+    "relatedCountryId": "poland"
+  },
+  {
+    "id": "hunt-poland-3",
+    "category": "geography",
+    "prompt": "Which country matches this: The Vistula River runs north through its heartland?",
+    "choices": [
+      "Poland",
+      "Australia",
+      "Iran",
+      "Ukraine"
+    ],
+    "answer": "Poland",
+    "relatedCountryId": "poland"
+  },
+  {
+    "id": "hunt-poland-4",
+    "category": "world-events",
+    "prompt": "Which country regained independence in 1918 after more than a century of partitions?",
+    "choices": [
+      "Poland",
+      "Australia",
+      "Iran",
+      "Ukraine"
+    ],
+    "answer": "Poland",
+    "relatedCountryId": "poland"
+  },
+  {
+    "id": "hunt-poland-5",
+    "category": "pop-culture",
+    "prompt": "Which country matches this: Pierogi dumplings are a staple dish with dozens of regional fillings?",
+    "choices": [
+      "Poland",
+      "Australia",
+      "Iran",
+      "Ukraine"
+    ],
+    "answer": "Poland",
+    "relatedCountryId": "poland"
+  },
+  {
+    "id": "hunt-ukraine-1",
+    "category": "fun-facts",
+    "prompt": "Which country is often called the breadbasket of Europe for its fertile black soil?",
+    "choices": [
+      "Ukraine",
+      "Australia",
+      "Saudi Arabia",
+      "South Africa"
+    ],
+    "answer": "Ukraine",
+    "relatedCountryId": "ukraine"
+  },
+  {
+    "id": "hunt-ukraine-2",
+    "category": "world-events",
+    "prompt": "Which country matches this: Chernobyl's exclusion zone lies in its north?",
+    "choices": [
+      "Ukraine",
+      "Australia",
+      "Saudi Arabia",
+      "South Africa"
+    ],
+    "answer": "Ukraine",
+    "relatedCountryId": "ukraine"
+  },
+  {
+    "id": "hunt-ukraine-3",
+    "category": "geography",
+    "prompt": "Which country is the largest country entirely within Europe by area?",
+    "choices": [
+      "Ukraine",
+      "Australia",
+      "Saudi Arabia",
+      "South Africa"
+    ],
+    "answer": "Ukraine",
+    "relatedCountryId": "ukraine"
+  },
+  {
+    "id": "hunt-ukraine-4",
+    "category": "geography",
+    "prompt": "Which country matches this: The Dnieper River divides much of its territory?",
+    "choices": [
+      "Ukraine",
+      "Australia",
+      "Saudi Arabia",
+      "South Africa"
+    ],
+    "answer": "Ukraine",
+    "relatedCountryId": "ukraine"
+  },
+  {
+    "id": "hunt-ukraine-5",
+    "category": "world-events",
+    "prompt": "Which country was a founding republic of the Soviet Union in 1922?",
+    "choices": [
+      "Ukraine",
+      "Australia",
+      "Saudi Arabia",
+      "South Africa"
+    ],
+    "answer": "Ukraine",
+    "relatedCountryId": "ukraine"
+  },
+  {
+    "id": "hunt-sweden-1",
+    "category": "geography",
+    "prompt": "Which country has more islands than any other country — over 260,000?",
+    "choices": [
+      "Sweden",
+      "Ukraine",
+      "Saudi Arabia",
+      "South Africa"
+    ],
+    "answer": "Sweden",
+    "relatedCountryId": "sweden"
+  },
+  {
+    "id": "hunt-sweden-2",
+    "category": "world-events",
+    "prompt": "Which country matches this: The Nobel Prizes in science and literature are awarded in its capital?",
+    "choices": [
+      "Sweden",
+      "Ukraine",
+      "Saudi Arabia",
+      "South Africa"
+    ],
+    "answer": "Sweden",
+    "relatedCountryId": "sweden"
+  },
+  {
+    "id": "hunt-sweden-3",
+    "category": "geography",
+    "prompt": "Which country matches this: Forests cover about 70% of its land?",
+    "choices": [
+      "Sweden",
+      "Ukraine",
+      "Saudi Arabia",
+      "South Africa"
+    ],
+    "answer": "Sweden",
+    "relatedCountryId": "sweden"
+  },
+  {
+    "id": "hunt-sweden-4",
+    "category": "world-events",
+    "prompt": "Which country has not fought a war in over two centuries?",
+    "choices": [
+      "Sweden",
+      "Ukraine",
+      "Saudi Arabia",
+      "South Africa"
+    ],
+    "answer": "Sweden",
+    "relatedCountryId": "sweden"
+  },
+  {
+    "id": "hunt-sweden-5",
+    "category": "fun-facts",
+    "prompt": "Which country matches this: The Northern Lights are visible from its far north in winter?",
+    "choices": [
+      "Sweden",
+      "Ukraine",
+      "Saudi Arabia",
+      "South Africa"
+    ],
+    "answer": "Sweden",
+    "relatedCountryId": "sweden"
+  },
+  {
+    "id": "hunt-norway-1",
+    "category": "geography",
+    "prompt": "Which country's fjords were carved by Ice Age glaciers?",
+    "choices": [
+      "Norway",
+      "Saudi Arabia",
+      "South Africa",
+      "Argentina"
+    ],
+    "answer": "Norway",
+    "relatedCountryId": "norway"
+  },
+  {
+    "id": "hunt-norway-2",
+    "category": "fun-facts",
+    "prompt": "Which country has the world's largest sovereign wealth fund from oil revenues?",
+    "choices": [
+      "Norway",
+      "Saudi Arabia",
+      "South Africa",
+      "Argentina"
+    ],
+    "answer": "Norway",
+    "relatedCountryId": "norway"
+  },
+  {
+    "id": "hunt-norway-3",
+    "category": "geography",
+    "prompt": "Which country matches this: The midnight sun shines for weeks in its Arctic north?",
+    "choices": [
+      "Norway",
+      "Saudi Arabia",
+      "South Africa",
+      "Argentina"
+    ],
+    "answer": "Norway",
+    "relatedCountryId": "norway"
+  },
+  {
+    "id": "hunt-norway-4",
+    "category": "fun-facts",
+    "prompt": "Which country matches this: Salmon farming is a major export industry along its coast?",
+    "choices": [
+      "Norway",
+      "Saudi Arabia",
+      "South Africa",
+      "Argentina"
+    ],
+    "answer": "Norway",
+    "relatedCountryId": "norway"
+  },
+  {
+    "id": "hunt-norway-5",
+    "category": "geography",
+    "prompt": "Which country shares the longest border in Europe with one western neighbor?",
+    "choices": [
+      "Norway",
+      "Saudi Arabia",
+      "South Africa",
+      "Argentina"
+    ],
+    "answer": "Norway",
+    "relatedCountryId": "norway"
+  }
+]

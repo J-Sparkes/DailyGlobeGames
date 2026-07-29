@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { MAX_HUNT_GUESSES, buildShareGrid, scoreForGuess } from "@/lib/hunt-scoring";
 import {
+  getHuntCuratedFactsForCountry,
   getHuntTriviaFact,
   getHuntTriviaFactsForCountry,
 } from "@/lib/hunt-trivia";
@@ -40,5 +41,18 @@ describe("hunt trivia", () => {
   it("builds fallback facts for countries without curated entries", () => {
     const facts = getHuntTriviaFactsForCountry("slovakia");
     expect(facts.length).toBeGreaterThanOrEqual(MAX_HUNT_GUESSES);
+  });
+
+  it("uses united-states id for curated US facts", () => {
+    const facts = getHuntTriviaFactsForCountry("united-states");
+    expect(facts.some((fact) => fact.toLowerCase().includes("mississippi"))).toBe(
+      true,
+    );
+  });
+
+  it("mixes quiz categories across a curated hunt round when available", () => {
+    const curated = getHuntCuratedFactsForCountry("south-korea");
+    const categories = new Set(curated.slice(0, 5).map((fact) => fact.category));
+    expect(categories.size).toBeGreaterThanOrEqual(2);
   });
 });

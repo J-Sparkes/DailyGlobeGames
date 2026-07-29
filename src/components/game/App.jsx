@@ -13,12 +13,10 @@ import { ModeSwitcher } from "@/components/game/ModeSwitcher";
 import { QuizDailyResult } from "@/components/game/QuizDailyResult";
 import { GameMenu } from "@/components/menu/GameMenu";
 import { TriviaGlobe } from "@/components/map/TriviaGlobe";
-import { useGeographyGame } from "@/lib/useGeographyGame";
 import {
-  calculateDistance,
-  getDirectionalHint,
-} from "@/lib/calculateDistance";
-import { getDailyTrivia } from "@/lib/daily-trivia";
+  DAILY_QUESTION_COUNT,
+  getDailyQuiz,
+} from "@/lib/daily-quiz";
 import { isUnlimitedPlaysEnabled } from "@/lib/daily-play";
 import {
   clearQuizDailyStorage,
@@ -27,87 +25,80 @@ import {
 } from "@/lib/quiz-daily-play";
 import { appendGuestQuizHistory } from "@/lib/guest-history";
 import { notifyRetentionUpdate, recordDailyComplete } from "@/lib/retention-events";
-import {
-  loadTriviaCountryLookup,
-  resolveTriviaCountryByName,
-  resolveTriviaCountryInput,
-} from "@/lib/trivia-country-resolve";
 import { useDailyDate } from "@/lib/use-daily-date";
 import { useDailyDateRollover } from "@/lib/use-daily-date-rollover";
+import { useQuizGame } from "@/lib/useQuizGame";
 import { useRetention } from "@/lib/use-retention";
+import { unCountryById } from "@/lib/un-countries";
 
-function normalizeCountryName(name) {
-  return String(name ?? "").trim().toLowerCase();
-}
-
-function countriesMatch(guessedCountry, targetCountry) {
-  return normalizeCountryName(guessedCountry) === normalizeCountryName(targetCountry);
-}
+const FEEDBACK_MS = 900;
 
 export default function App() {
   const {
     score,
-    lives,
-    currentClueIndex,
-    guesses,
+    currentQuestionIndex,
+    answers,
     gameMode,
+    dailyCorrect,
+    bonusCorrect,
     gameState,
     locked,
-    handleGuess,
-    requestNextClue,
+    answerQuestion,
     resetForUnlimitedReplay,
-  } = useGeographyGame();
+  } = useQuizGame();
 
   const dateSeed = useDailyDate();
   const { calendarStreak } = useRetention();
   const dateStale = useDailyDateRollover(dateSeed);
   const unlimited = isUnlimitedPlaysEnabled();
 
-  const [countryLookup, setCountryLookup] = useState(null);
-  const [pins, setPins] = useState([]);
   const [cameraTarget, setCameraTarget] = useState(null);
   const [successCountryId, setSuccessCountryId] = useState(null);
-  const [toast, setToast] = useState("");
   const [menuOpen, setMenuOpen] = useState(false);
   const [resultsDismissed, setResultsDismissed] = useState(false);
   const [completedResult, setCompletedResult] = useState(null);
   const [freshComplete, setFreshComplete] = useState(false);
   const [initialized, setInitialized] = useState(false);
-  const toastTimerRef = useRef(null);
+  const [awaitingAdvance, setAwaitingAdvance] = useState(false);
   const savedResultRef = useRef(false);
+  const advanceTimerRef = useRef(null);
 
-  const isPlaying = gameState === "playing" && !locked && !completedResult;
+  const quiz = useMemo(() => getDailyQuiz(dateSeed), [dateSeed]);
+
+  const currentQuestion = useMemo(() => {
+    if (gameMode === "bonus") return quiz.bonus;
+    return quiz.questions[currentQuestionIndex] ?? null;
+  }, [currentQuestionIndex, gameMode, quiz]);
+
+  const isPlaying =
+    gameState === "playing" && !locked && !completedResult && !awaitingAdvance;
   const showResultOverlay = Boolean(completedResult) && !resultsDismissed;
 
-  const triviaDaily = useMemo(() => getDailyTrivia(dateSeed), [dateSeed]);
-
-  const currentRound = useMemo(() => {
-    const round = gameMode === "bonus" ? triviaDaily.bonus : triviaDaily.daily;
-    const resolved = countryLookup
-      ? resolveTriviaCountryByName(round.name, countryLookup)
-      : null;
-    if (!resolved) return round;
-    return {
-      ...round,
-      countryId: resolved.countryId,
-      coordinates: resolved.coordinates,
-    };
-  }, [countryLookup, gameMode, triviaDaily]);
-
   const quizPrompt = useMemo(() => {
-    if (!isPlaying) return undefined;
-    if (gameMode === "bonus") return "Bonus round — type the country name.";
-    return "Read the clues, then type the country name.";
-  }, [gameMode, isPlaying]);
+    if (!isPlaying && !awaitingAdvance) return undefined;
+    if (gameMode === "bonus") return "Perfect run — bonus question.";
+    return "Five questions. Nail them all for a bonus.";
+  }, [awaitingAdvance, gameMode, isPlaying]);
 
-  useEffect(() => {
-    loadTriviaCountryLookup().then(setCountryLookup);
-  }, []);
+  const questionMeta = useMemo(() => {
+    if ((!isPlaying && !awaitingAdvance) || !currentQuestion) return undefined;
+    if (gameMode === "bonus") return "Bonus question";
+    return `Question ${Math.min(currentQuestionIndex + 1, DAILY_QUESTION_COUNT)} of ${DAILY_QUESTION_COUNT}`;
+  }, [
+    awaitingAdvance,
+    currentQuestion,
+    currentQuestionIndex,
+    gameMode,
+    isPlaying,
+  ]);
 
   useEffect(() => {
     savedResultRef.current = false;
     setResultsDismissed(false);
     setFreshComplete(false);
+    setAwaitingAdvance(false);
+    setSuccessCountryId(null);
+    setCameraTarget(null);
 
     const completed = getQuizCompletedForDate(dateSeed);
     setCompletedResult(completed);
@@ -115,14 +106,9 @@ export default function App() {
   }, [dateSeed]);
 
   useEffect(() => {
-    setSuccessCountryId(null);
-    setPins([]);
-  }, [gameMode]);
-
-  useEffect(() => {
     return () => {
-      if (toastTimerRef.current) {
-        window.clearTimeout(toastTimerRef.current);
+      if (advanceTimerRef.current) {
+        window.clearTimeout(advanceTimerRef.current);
       }
     };
   }, []);
@@ -134,10 +120,10 @@ export default function App() {
     const result = {
       date: dateSeed,
       score,
-      won: gameState === "won",
-      dailyCountry: triviaDaily.daily.name,
-      bonusCountry: triviaDaily.bonus.name,
-      guesses,
+      won: gameState === "won" || dailyCorrect === DAILY_QUESTION_COUNT,
+      dailyCorrect,
+      bonusCorrect,
+      answers,
     };
 
     savedResultRef.current = true;
@@ -148,20 +134,27 @@ export default function App() {
     setCompletedResult(result);
     setFreshComplete(true);
     setResultsDismissed(false);
-  }, [dateSeed, gameState, guesses, initialized, locked, score]);
+    setAwaitingAdvance(false);
+  }, [
+    answers,
+    bonusCorrect,
+    dailyCorrect,
+    dateSeed,
+    gameState,
+    initialized,
+    locked,
+    score,
+  ]);
 
-  const showToast = useCallback((message) => {
-    setToast(message);
-    if (toastTimerRef.current) {
-      window.clearTimeout(toastTimerRef.current);
-    }
-    toastTimerRef.current = window.setTimeout(() => setToast(""), 4500);
-  }, []);
+  const focusCountry = useCallback((countryId) => {
+    if (!countryId) return;
+    const un = unCountryById.get(countryId);
+    if (!un) return;
 
-  const focusGlobe = useCallback((coordinates) => {
+    setSuccessCountryId(countryId);
     setCameraTarget({
-      lat: coordinates.lat,
-      lng: coordinates.lng,
+      lat: un.lat,
+      lng: un.lng,
       token: Date.now(),
       durationMs: 1200,
     });
@@ -173,78 +166,38 @@ export default function App() {
     setCompletedResult(null);
     setFreshComplete(false);
     setResultsDismissed(false);
+    setAwaitingAdvance(false);
+    setSuccessCountryId(null);
     resetForUnlimitedReplay();
   }, [resetForUnlimitedReplay]);
 
-  const onGuessSubmit = useCallback(
-    (rawInput) => {
-      if (!isPlaying || !countryLookup) return;
+  const onAnswer = useCallback(
+    (choiceIndex, isCorrect) => {
+      if (!currentQuestion || awaitingAdvance) return;
 
-      const target = currentRound;
-      const resolvedGuess = resolveTriviaCountryInput(rawInput, countryLookup);
-      const guessLabel = resolvedGuess?.name ?? rawInput.trim();
-      const isCorrect = countriesMatch(guessLabel, target.name);
-      const resolvedTarget = resolveTriviaCountryByName(target.name, countryLookup);
+      const question = currentQuestion;
+      setAwaitingAdvance(true);
 
-      handleGuess(guessLabel, target.name);
-
-      if (isCorrect) {
-        setSuccessCountryId(resolvedTarget?.countryId ?? null);
-        focusGlobe(target.coordinates);
-
-        if (gameMode === "daily") {
-          showToast("Daily complete! Bonus round unlocked.");
-        }
-        return;
+      if (isCorrect && question.relatedCountryId) {
+        focusCountry(question.relatedCountryId);
       }
 
-      if (resolvedGuess) {
-        setPins((previous) => [
-          ...previous,
-          {
-            id: `pin-${Date.now()}-${previous.length}`,
-            lat: resolvedGuess.coordinates.lat,
-            lng: resolvedGuess.coordinates.lng,
-            label: resolvedGuess.name,
-            color: "#ef4444",
-          },
-        ]);
-        focusGlobe(resolvedGuess.coordinates);
-
-        const distanceKm = calculateDistance(
-          resolvedGuess.coordinates,
-          target.coordinates,
-        );
-        const direction = getDirectionalHint(
-          resolvedGuess.coordinates,
-          target.coordinates,
-        );
-
-        showToast(
-          `Wrong! ${resolvedGuess.name} is ${distanceKm.toLocaleString()} km away ${direction}`,
-        );
-        return;
+      if (advanceTimerRef.current) {
+        window.clearTimeout(advanceTimerRef.current);
       }
-
-      showToast("We couldn't find that country on the map.");
+      // Keep the answered question on screen for feedback, then commit.
+      advanceTimerRef.current = window.setTimeout(() => {
+        answerQuestion(question.id, choiceIndex, isCorrect);
+        setAwaitingAdvance(false);
+      }, FEEDBACK_MS);
     },
-    [
-      countryLookup,
-      currentRound,
-      focusGlobe,
-      gameMode,
-      handleGuess,
-      isPlaying,
-      showToast,
-    ],
+    [answerQuestion, awaitingAdvance, currentQuestion, focusCountry],
   );
 
   return (
     <div className="relative h-full w-full pointer-events-none">
-      {/* Guessing happens in the search bar, so the globe stays browsable
-          even after today's quiz is done. */}
       <TriviaGlobe
-        pins={pins}
+        pins={[]}
         cameraTarget={cameraTarget}
         successCountryId={successCountryId}
         interactive
@@ -271,11 +224,7 @@ export default function App() {
                 ? "You've played today's quiz."
                 : quizPrompt
             }
-            meta={
-              isPlaying
-                ? `Clue ${Math.min(currentClueIndex + 1, currentRound.clues.length)} of ${currentRound.clues.length}`
-                : undefined
-            }
+            meta={questionMeta}
             dateStale={dateStale}
             onDateRefresh={() => window.location.reload()}
             modeSwitcher={<ModeSwitcher />}
@@ -284,27 +233,19 @@ export default function App() {
 
         <HudSpacer />
 
-        {toast && isPlaying && (
-          <div
-            className="pointer-events-none absolute inset-x-0 top-[calc(max(0.75rem,var(--safe-top))+4.5rem)] z-[12] flex justify-center px-3 sm:top-[calc(max(0.75rem,var(--safe-top))+3.5rem)]"
-            role="status"
-            aria-live="polite"
-          >
-            <div className="w-[min(100%,24rem)] rounded-lg border border-red-400/30 bg-[rgba(40,10,10,0.88)] px-4 py-3 text-center text-sm font-medium text-red-100 shadow-lg backdrop-blur-md">
-              {toast}
-            </div>
-          </div>
-        )}
-
-        {isPlaying && (
+        {(isPlaying || awaitingAdvance) && currentQuestion && (
           <GameOverlay
+            question={currentQuestion}
+            questionLabel={
+              gameMode === "bonus"
+                ? "Bonus"
+                : `Question ${currentQuestionIndex + 1} of ${DAILY_QUESTION_COUNT}`
+            }
             score={score}
-            lives={lives}
-            currentClueIndex={currentClueIndex}
-            clues={currentRound.clues}
-            onNextClue={requestNextClue}
-            onGuessSubmit={onGuessSubmit}
-            disabled={false}
+            correctCount={dailyCorrect}
+            totalDaily={DAILY_QUESTION_COUNT}
+            disabled={awaitingAdvance}
+            onAnswer={onAnswer}
           />
         )}
 

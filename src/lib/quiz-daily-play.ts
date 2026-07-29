@@ -3,22 +3,28 @@ import { isUnlimitedPlaysEnabled } from "@/lib/daily-play";
 
 const STORAGE_KEY = "geography-game-quiz-daily-v1";
 
+export type QuizAnswerRecord = {
+  questionId: string;
+  choiceIndex: number;
+  correct: boolean;
+};
+
 export interface QuizDailyProgress {
   date: string;
   score: number;
-  lives: number;
-  currentClueIndex: number;
-  guesses: string[];
+  currentQuestionIndex: number;
+  answers: QuizAnswerRecord[];
   gameMode: "daily" | "bonus";
+  dailyCorrect: number;
 }
 
 export interface CompletedQuizResult {
   date: string;
   score: number;
   won: boolean;
-  dailyCountry: string;
-  bonusCountry: string;
-  guesses: string[];
+  dailyCorrect: number;
+  bonusCorrect: boolean | null;
+  answers: QuizAnswerRecord[];
 }
 
 interface QuizStorage {
@@ -43,14 +49,27 @@ function writeStorage(data: QuizStorage): void {
   window.localStorage.setItem(STORAGE_KEY, JSON.stringify(data));
 }
 
+function isModernProgress(
+  progress: QuizDailyProgress | Record<string, unknown>,
+): progress is QuizDailyProgress {
+  return Array.isArray((progress as QuizDailyProgress).answers);
+}
+
+function isModernCompleted(
+  completed: CompletedQuizResult | Record<string, unknown>,
+): completed is CompletedQuizResult {
+  return typeof (completed as CompletedQuizResult).dailyCorrect === "number";
+}
+
 export function getQuizCompletedForDate(
   date: string = getDateSeed(),
 ): CompletedQuizResult | null {
   if (isUnlimitedPlaysEnabled()) return null;
 
   const { completed } = readStorage();
-  if (completed?.date === date) return completed;
-  return null;
+  if (!completed || completed.date !== date) return null;
+  if (!isModernCompleted(completed)) return null;
+  return completed;
 }
 
 export function getQuizCompletedForToday(): CompletedQuizResult | null {
@@ -63,8 +82,9 @@ export function getQuizProgressForDate(
   if (isUnlimitedPlaysEnabled()) return null;
 
   const { progress } = readStorage();
-  if (progress?.date === date) return progress;
-  return null;
+  if (!progress || progress.date !== date) return null;
+  if (!isModernProgress(progress)) return null;
+  return progress;
 }
 
 export function getQuizProgressForToday(): QuizDailyProgress | null {
@@ -103,8 +123,8 @@ export function saveQuizCompleted(score: number, date: string = getDateSeed()): 
     date,
     score,
     won: true,
-    dailyCountry: "",
-    bonusCountry: "",
-    guesses: [],
+    dailyCorrect: 5,
+    bonusCorrect: null,
+    answers: [],
   });
 }

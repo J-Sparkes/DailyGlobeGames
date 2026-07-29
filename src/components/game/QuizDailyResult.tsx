@@ -8,6 +8,7 @@ import {
   formatCountdown,
   getMsUntilNextPuzzle,
 } from "@/lib/daily-play";
+import { DAILY_QUESTION_COUNT } from "@/lib/daily-quiz";
 import type { CompletedQuizResult } from "@/lib/quiz-daily-play";
 import { useRetention } from "@/lib/use-retention";
 import { useCountUp } from "@/lib/use-count-up";
@@ -44,8 +45,16 @@ export function QuizDailyResult({
   const statusMessage = isAlreadyPlayed
     ? `Next puzzle in ${countdown}`
     : result.won
-      ? "Nice work — see you tomorrow for two new countries."
-      : "Tough break — come back tomorrow for a fresh quiz.";
+      ? result.bonusCorrect
+        ? "Clean sweep — bonus nailed too."
+        : "Five for five. Bonus was tough — see you tomorrow."
+      : "Come back tomorrow for five fresh questions.";
+
+  const detailParts = [
+    `${result.dailyCorrect}/${DAILY_QUESTION_COUNT} correct`,
+  ];
+  if (result.bonusCorrect === true) detailParts.push("Bonus: yes");
+  if (result.bonusCorrect === false) detailParts.push("Bonus: missed");
 
   return (
     <div className={isOverlay ? "result-overlay-content" : "hud-panel"}>
@@ -74,12 +83,9 @@ export function QuizDailyResult({
 
         <div>
           <p className="text-xs text-[var(--ui-text-muted)]">{statusMessage}</p>
-          {result.dailyCountry && (
-            <p className="mt-2 text-xs text-[var(--ui-text-muted)]">
-              Daily: {result.dailyCountry}
-              {result.bonusCountry ? ` · Bonus: ${result.bonusCountry}` : ""}
-            </p>
-          )}
+          <p className="mt-2 text-xs text-[var(--ui-text-muted)]">
+            {detailParts.join(" · ")}
+          </p>
         </div>
 
         <TrifectaNudge status={trifecta} compact={isOverlay} />
