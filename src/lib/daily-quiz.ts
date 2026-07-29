@@ -12,7 +12,7 @@ export type QuizQuestionSource = {
   prompt: string;
   choices: string[];
   answer: string;
-  relatedCountryId?: string;
+  relatedCountryId: string;
 };
 
 export type QuizQuestion = {
@@ -21,7 +21,7 @@ export type QuizQuestion = {
   prompt: string;
   choices: string[];
   answerIndex: number;
-  relatedCountryId?: string;
+  relatedCountryId: string;
 };
 
 export type DailyQuiz = {
